@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---- Effects used by the trade pages (fitter / electrician / sewing) ---- */
+
+/* Fade-up on scroll. Only hidden when JS is running (html.js), so content never disappears without JS. */
+.js .reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s ease; }
+.js .reveal.is-visible { opacity: 1; transform: none; }
+.reveal-d1 { transition-delay: .08s; }
+.reveal-d2 { transition-delay: .16s; }
+.reveal-d3 { transition-delay: .24s; }
+
+/* Hero entrance */
+@keyframes ss-fade-up { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+.hero-in { animation: ss-fade-up .8s ease both; }
+.hero-in-2 { animation-delay: .12s; }
+.hero-in-3 { animation-delay: .24s; }
+.hero-in-4 { animation-delay: .36s; }
+
+/* Gently floating badges */
+@keyframes ss-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+.animate-float { animation: ss-float 5s ease-in-out infinite; }
+.animate-float-slow { animation: ss-float 6.5s ease-in-out infinite; animation-delay: .8s; }
+
+/* Dotted texture for dark sections */
+.hero-pattern { background-image: radial-gradient(rgba(255, 255, 255, .09) 1px, transparent 1px); background-size: 22px 22px; }
+
+/* Yellow-to-red gradient text */
+.text-gradient { background: linear-gradient(90deg, #fde047, #fb923c 55%, #f87171); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.text-gradient-dark { background: linear-gradient(90deg, #1d4ed8, #dc2626); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* Light sweep across primary buttons */
+.btn-shine { position: relative; overflow: hidden; isolation: isolate; }
+.btn-shine::after { content: ""; position: absolute; top: 0; left: -80%; width: 45%; height: 100%; z-index: -1;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, .45), transparent); transform: skewX(-20deg);
+  animation: ss-shine 3.8s ease-in-out infinite; }
+@keyframes ss-shine { 0% { left: -80%; } 55%, 100% { left: 135%; } }
+
+/* Endless logo strip */
+@keyframes ss-marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.marquee-track { width: max-content; animation: ss-marquee 32s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+.marquee { -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+
+/* FAQ accordion marker */
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
+
+/* Placement record chart: hover dims the other columns; tooltip uses line keys */
+.pc-svg .pc-col { transition: opacity .2s; }
+.pc-svg.is-hover .pc-col { opacity: .4; }
+.pc-svg.is-hover .pc-col.is-active { opacity: 1; }
+.pc-hit { cursor: pointer; outline: none; }
+.pc-hit:focus-visible { stroke: #1e3a8a; stroke-width: 2; }
+.pc-tip { position: absolute; z-index: 10; min-width: 150px; background: #fff; color: #191919; border: 1px solid rgba(11, 11, 11, .1); border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, .12); padding: 10px 12px; font: 13px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; pointer-events: none; }
+.pc-tip-total { font-weight: 800; font-size: 16px; }
+.pc-tip-year { color: #666; margin-bottom: 6px; }
+.pc-tip-row { display: flex; align-items: center; gap: 6px; }
+.pc-key { display: inline-block; width: 14px; height: 2px; border-radius: 1px; }
+/* Devanagari: letter-spacing breaks letter joins, so switch it off on Hindi pages */
+html[lang="hi"] [class*="tracking-"] { letter-spacing: normal !important; }
+/* Placement list rows hidden by the filters */
+.pr-row[hidden] { display: none !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+  .hero-in, .animate-float, .animate-float-slow, .marquee-track, .btn-shine::after { animation: none; }
+}
+
+/* notices-phone: the homepage notice board shows the 3 newest notices on phones */
+@media (max-width: 639px) { #notices [data-target] > li:nth-child(n+4) { display: none; } }

@@ -1,0 +1,238 @@
+year,name,trade,company,city,type
+2021,Sample Trainee 001,Fitter,Yazaki,Bawal,Job
+2021,Sample Trainee 002,Fitter,Motherson,Noida,Job
+2021,Sample Trainee 003,Fitter,Maruti Suzuki,Manesar,Job
+2021,Sample Trainee 004,Fitter,Maruti Suzuki,Manesar,Job
+2021,Sample Trainee 005,Fitter,Tata Motors,Pune,Job
+2021,Sample Trainee 006,Fitter,Honda,Greater Noida,Apprenticeship
+2021,Sample Trainee 007,Fitter,Motherson,Noida,Job
+2021,Sample Trainee 008,Fitter,Honda,Greater Noida,Apprenticeship
+2021,Sample Trainee 009,Fitter,Motherson,Noida,Apprenticeship
+2021,Sample Trainee 010,Fitter,TVS,Hosur,Apprenticeship
+2021,Sample Trainee 011,Fitter,Honda,Greater Noida,Job
+2021,Sample Trainee 012,Fitter,TVS,Hosur,Job
+2021,Sample Trainee 013,Fitter,TVS,Hosur,Job
+2021,Sample Trainee 014,Fitter,Tata Motors,Pune,Job
+2021,Sample Trainee 015,Electrician,Tata Motors,Pune,Job
+2021,Sample Trainee 016,Electrician,Hero MotoCorp,Haridwar,Apprenticeship
+2021,Sample Trainee 017,Electrician,Hero MotoCorp,Haridwar,Job
+2021,Sample Trainee 018,Electrician,TVS,Hosur,Job
+2021,Sample Trainee 019,Electrician,Local workshop,Kanpur,Apprenticeship
+2021,Sample Trainee 020,Electrician,TVS,Hosur,Job
+2021,Sample Trainee 021,Electrician,Honda,Greater Noida,Job
+2021,Sample Trainee 022,Electrician,L&T,Kanpur,Job
+2021,Sample Trainee 023,Electrician,TVS,Hosur,Apprenticeship
+2021,Sample Trainee 024,Sewing Technology,Honda,Greater Noida,Job
+2021,Sample Trainee 025,Sewing Technology,L&T,Kanpur,Job
+2021,Sample Trainee 026,Sewing Technology,Yazaki,Bawal,Job
+2021,Sample Trainee 027,Sewing Technology,Gabriel India Ltd.,Manesar,Job
+2021,Sample Trainee 028,Sewing Technology,Honda,Greater Noida,Job
+2021,Sample Trainee 029,Sewing Technology,Honda,Greater Noida,Apprenticeship
+2021,Sample Trainee 030,COPA,Bajaj,Pune,Job
+2021,Sample Trainee 031,COPA,Yazaki,Bawal,Job
+2021,Sample Trainee 032,COPA,Bajaj,Pune,Job
+2022,Sample Trainee 033,Fitter,Maruti Suzuki,Manesar,Apprenticeship
+2022,Sample Trainee 034,Fitter,Motherson,Noida,Apprenticeship
+2022,Sample Trainee 035,Fitter,Yazaki,Bawal,Apprenticeship
+2022,Sample Trainee 036,Fitter,Gabriel India Ltd.,Manesar,Job
+2022,Sample Trainee 037,Fitter,Local workshop,Kanpur,Apprenticeship
+2022,Sample Trainee 038,Fitter,L&T,Kanpur,Job
+2022,Sample Trainee 039,Fitter,Yazaki,Bawal,Job
+2022,Sample Trainee 040,Fitter,Yazaki,Bawal,Job
+2022,Sample Trainee 041,Fitter,TVS,Hosur,Job
+2022,Sample Trainee 042,Fitter,Maruti Suzuki,Manesar,Job
+2022,Sample Trainee 043,Fitter,Bajaj,Pune,Job
+2022,Sample Trainee 044,Fitter,Local workshop,Kanpur,Apprenticeship
+2022,Sample Trainee 045,Fitter,Bajaj,Pune,Job
+2022,Sample Trainee 046,Fitter,Local workshop,Kanpur,Job
+2022,Sample Trainee 047,Fitter,Bajaj,Pune,Job
+2022,Sample Trainee 048,Fitter,Local workshop,Kanpur,Job
+2022,Sample Trainee 049,Fitter,Gabriel India Ltd.,Manesar,Job
+2022,Sample Trainee 050,Electrician,TVS,Hosur,Apprenticeship
+2022,Sample Trainee 051,Electrician,Tata Motors,Pune,Apprenticeship
+2022,Sample Trainee 052,Electrician,Bajaj,Pune,Apprenticeship
+2022,Sample Trainee 053,Electrician,Honda,Greater Noida,Job
+2022,Sample Trainee 054,Electrician,Gabriel India Ltd.,Manesar,Apprenticeship
+2022,Sample Trainee 055,Electrician,Gabriel India Ltd.,Manesar,Job
+2022,Sample Trainee 056,Electrician,Bajaj,Pune,Job
+2022,Sample Trainee 057,Electrician,Motherson,Noida,Job
+2022,Sample Trainee 058,Electrician,Bajaj,Pune,Job
+2022,Sample Trainee 059,Electrician,Yazaki,Bawal,Job
+2022,Sample Trainee 060,Electrician,Motherson,Noida,Job
+2022,Sample Trainee 061,Sewing Technology,Hero MotoCorp,Haridwar,Apprenticeship
+2022,Sample Trainee 062,Sewing Technology,Hero MotoCorp,Haridwar,Apprenticeship
+2022,Sample Trainee 063,Sewing Technology,Honda,Greater Noida,Apprenticeship
+2022,Sample Trainee 064,Sewing Technology,TVS,Hosur,Apprenticeship
+2022,Sample Trainee 065,Sewing Technology,Bajaj,Pune,Apprenticeship
+2022,Sample Trainee 066,Sewing Technology,Motherson,Noida,Job
+2022,Sample Trainee 067,Sewing Technology,TVS,Hosur,Job
+2022,Sample Trainee 068,COPA,Hero MotoCorp,Haridwar,Job
+2022,Sample Trainee 069,COPA,L&T,Kanpur,Job
+2022,Sample Trainee 070,COPA,Local workshop,Kanpur,Job
+2022,Sample Trainee 071,COPA,Tata Motors,Pune,Job
+2023,Sample Trainee 072,Fitter,Local workshop,Kanpur,Job
+2023,Sample Trainee 073,Fitter,Motherson,Noida,Job
+2023,Sample Trainee 074,Fitter,Motherson,Noida,Apprenticeship
+2023,Sample Trainee 075,Fitter,Local workshop,Kanpur,Job
+2023,Sample Trainee 076,Fitter,Honda,Greater Noida,Apprenticeship
+2023,Sample Trainee 077,Fitter,Honda,Greater Noida,Job
+2023,Sample Trainee 078,Fitter,Maruti Suzuki,Manesar,Job
+2023,Sample Trainee 079,Fitter,Tata Motors,Pune,Apprenticeship
+2023,Sample Trainee 080,Fitter,TVS,Hosur,Apprenticeship
+2023,Sample Trainee 081,Fitter,Maruti Suzuki,Manesar,Job
+2023,Sample Trainee 082,Fitter,TVS,Hosur,Apprenticeship
+2023,Sample Trainee 083,Fitter,Honda,Greater Noida,Job
+2023,Sample Trainee 084,Fitter,Hero MotoCorp,Haridwar,Job
+2023,Sample Trainee 085,Fitter,Yazaki,Bawal,Job
+2023,Sample Trainee 086,Fitter,Gabriel India Ltd.,Manesar,Apprenticeship
+2023,Sample Trainee 087,Fitter,Gabriel India Ltd.,Manesar,Job
+2023,Sample Trainee 088,Fitter,Gabriel India Ltd.,Manesar,Job
+2023,Sample Trainee 089,Fitter,Bajaj,Pune,Apprenticeship
+2023,Sample Trainee 090,Fitter,Maruti Suzuki,Manesar,Job
+2023,Sample Trainee 091,Fitter,Bajaj,Pune,Job
+2023,Sample Trainee 092,Fitter,Hero MotoCorp,Haridwar,Job
+2023,Sample Trainee 093,Electrician,Honda,Greater Noida,Job
+2023,Sample Trainee 094,Electrician,L&T,Kanpur,Job
+2023,Sample Trainee 095,Electrician,L&T,Kanpur,Job
+2023,Sample Trainee 096,Electrician,L&T,Kanpur,Apprenticeship
+2023,Sample Trainee 097,Electrician,Local workshop,Kanpur,Job
+2023,Sample Trainee 098,Electrician,Bajaj,Pune,Job
+2023,Sample Trainee 099,Electrician,Hero MotoCorp,Haridwar,Job
+2023,Sample Trainee 100,Electrician,Honda,Greater Noida,Job
+2023,Sample Trainee 101,Electrician,L&T,Kanpur,Job
+2023,Sample Trainee 102,Electrician,Honda,Greater Noida,Job
+2023,Sample Trainee 103,Electrician,Honda,Greater Noida,Job
+2023,Sample Trainee 104,Electrician,Motherson,Noida,Job
+2023,Sample Trainee 105,Electrician,Honda,Greater Noida,Apprenticeship
+2023,Sample Trainee 106,Sewing Technology,Gabriel India Ltd.,Manesar,Job
+2023,Sample Trainee 107,Sewing Technology,Tata Motors,Pune,Job
+2023,Sample Trainee 108,Sewing Technology,Bajaj,Pune,Job
+2023,Sample Trainee 109,Sewing Technology,Honda,Greater Noida,Job
+2023,Sample Trainee 110,Sewing Technology,Yazaki,Bawal,Job
+2023,Sample Trainee 111,Sewing Technology,Yazaki,Bawal,Job
+2023,Sample Trainee 112,Sewing Technology,Yazaki,Bawal,Apprenticeship
+2023,Sample Trainee 113,Sewing Technology,Maruti Suzuki,Manesar,Apprenticeship
+2023,Sample Trainee 114,COPA,Honda,Greater Noida,Job
+2023,Sample Trainee 115,COPA,Gabriel India Ltd.,Manesar,Job
+2023,Sample Trainee 116,COPA,TVS,Hosur,Job
+2023,Sample Trainee 117,COPA,Gabriel India Ltd.,Manesar,Job
+2023,Sample Trainee 118,COPA,Yazaki,Bawal,Job
+2024,Sample Trainee 119,Fitter,Maruti Suzuki,Manesar,Job
+2024,Sample Trainee 120,Fitter,Maruti Suzuki,Manesar,Job
+2024,Sample Trainee 121,Fitter,Honda,Greater Noida,Job
+2024,Sample Trainee 122,Fitter,Hero MotoCorp,Haridwar,Job
+2024,Sample Trainee 123,Fitter,Local workshop,Kanpur,Job
+2024,Sample Trainee 124,Fitter,Motherson,Noida,Job
+2024,Sample Trainee 125,Fitter,Maruti Suzuki,Manesar,Job
+2024,Sample Trainee 126,Fitter,Hero MotoCorp,Haridwar,Job
+2024,Sample Trainee 127,Fitter,Tata Motors,Pune,Apprenticeship
+2024,Sample Trainee 128,Fitter,Gabriel India Ltd.,Manesar,Job
+2024,Sample Trainee 129,Fitter,Hero MotoCorp,Haridwar,Job
+2024,Sample Trainee 130,Fitter,TVS,Hosur,Job
+2024,Sample Trainee 131,Fitter,Local workshop,Kanpur,Job
+2024,Sample Trainee 132,Fitter,Hero MotoCorp,Haridwar,Job
+2024,Sample Trainee 133,Fitter,Hero MotoCorp,Haridwar,Apprenticeship
+2024,Sample Trainee 134,Fitter,Local workshop,Kanpur,Apprenticeship
+2024,Sample Trainee 135,Fitter,Hero MotoCorp,Haridwar,Job
+2024,Sample Trainee 136,Fitter,Honda,Greater Noida,Job
+2024,Sample Trainee 137,Fitter,Honda,Greater Noida,Apprenticeship
+2024,Sample Trainee 138,Fitter,Honda,Greater Noida,Apprenticeship
+2024,Sample Trainee 139,Fitter,Honda,Greater Noida,Job
+2024,Sample Trainee 140,Fitter,Yazaki,Bawal,Apprenticeship
+2024,Sample Trainee 141,Fitter,Motherson,Noida,Job
+2024,Sample Trainee 142,Fitter,Tata Motors,Pune,Job
+2024,Sample Trainee 143,Electrician,Yazaki,Bawal,Job
+2024,Sample Trainee 144,Electrician,Local workshop,Kanpur,Job
+2024,Sample Trainee 145,Electrician,L&T,Kanpur,Job
+2024,Sample Trainee 146,Electrician,L&T,Kanpur,Apprenticeship
+2024,Sample Trainee 147,Electrician,Hero MotoCorp,Haridwar,Job
+2024,Sample Trainee 148,Electrician,Tata Motors,Pune,Job
+2024,Sample Trainee 149,Electrician,Hero MotoCorp,Haridwar,Job
+2024,Sample Trainee 150,Electrician,Hero MotoCorp,Haridwar,Apprenticeship
+2024,Sample Trainee 151,Electrician,Gabriel India Ltd.,Manesar,Job
+2024,Sample Trainee 152,Electrician,Maruti Suzuki,Manesar,Job
+2024,Sample Trainee 153,Electrician,Yazaki,Bawal,Job
+2024,Sample Trainee 154,Electrician,L&T,Kanpur,Job
+2024,Sample Trainee 155,Electrician,Maruti Suzuki,Manesar,Job
+2024,Sample Trainee 156,Electrician,Tata Motors,Pune,Apprenticeship
+2024,Sample Trainee 157,Electrician,Bajaj,Pune,Apprenticeship
+2024,Sample Trainee 158,Electrician,Maruti Suzuki,Manesar,Job
+2024,Sample Trainee 159,Sewing Technology,L&T,Kanpur,Apprenticeship
+2024,Sample Trainee 160,Sewing Technology,Maruti Suzuki,Manesar,Job
+2024,Sample Trainee 161,Sewing Technology,TVS,Hosur,Job
+2024,Sample Trainee 162,Sewing Technology,TVS,Hosur,Job
+2024,Sample Trainee 163,Sewing Technology,Bajaj,Pune,Job
+2024,Sample Trainee 164,Sewing Technology,L&T,Kanpur,Job
+2024,Sample Trainee 165,Sewing Technology,L&T,Kanpur,Job
+2024,Sample Trainee 166,Sewing Technology,L&T,Kanpur,Job
+2024,Sample Trainee 167,Sewing Technology,Bajaj,Pune,Job
+2024,Sample Trainee 168,COPA,Honda,Greater Noida,Job
+2024,Sample Trainee 169,COPA,Hero MotoCorp,Haridwar,Job
+2024,Sample Trainee 170,COPA,Motherson,Noida,Job
+2024,Sample Trainee 171,COPA,Maruti Suzuki,Manesar,Job
+2024,Sample Trainee 172,COPA,Motherson,Noida,Apprenticeship
+2024,Sample Trainee 173,COPA,Local workshop,Kanpur,Job
+2025,Sample Trainee 174,Fitter,Maruti Suzuki,Manesar,Job
+2025,Sample Trainee 175,Fitter,Hero MotoCorp,Haridwar,Job
+2025,Sample Trainee 176,Fitter,Local workshop,Kanpur,Job
+2025,Sample Trainee 177,Fitter,Hero MotoCorp,Haridwar,Apprenticeship
+2025,Sample Trainee 178,Fitter,Hero MotoCorp,Haridwar,Job
+2025,Sample Trainee 179,Fitter,Honda,Greater Noida,Job
+2025,Sample Trainee 180,Fitter,Maruti Suzuki,Manesar,Job
+2025,Sample Trainee 181,Fitter,Gabriel India Ltd.,Manesar,Apprenticeship
+2025,Sample Trainee 182,Fitter,Local workshop,Kanpur,Job
+2025,Sample Trainee 183,Fitter,Hero MotoCorp,Haridwar,Job
+2025,Sample Trainee 184,Fitter,L&T,Kanpur,Job
+2025,Sample Trainee 185,Fitter,Motherson,Noida,Apprenticeship
+2025,Sample Trainee 186,Fitter,Yazaki,Bawal,Apprenticeship
+2025,Sample Trainee 187,Fitter,Yazaki,Bawal,Apprenticeship
+2025,Sample Trainee 188,Fitter,L&T,Kanpur,Job
+2025,Sample Trainee 189,Fitter,Tata Motors,Pune,Job
+2025,Sample Trainee 190,Fitter,L&T,Kanpur,Job
+2025,Sample Trainee 191,Fitter,L&T,Kanpur,Job
+2025,Sample Trainee 192,Fitter,Maruti Suzuki,Manesar,Job
+2025,Sample Trainee 193,Fitter,Honda,Greater Noida,Job
+2025,Sample Trainee 194,Fitter,Maruti Suzuki,Manesar,Apprenticeship
+2025,Sample Trainee 195,Fitter,Bajaj,Pune,Apprenticeship
+2025,Sample Trainee 196,Fitter,Hero MotoCorp,Haridwar,Apprenticeship
+2025,Sample Trainee 197,Fitter,Hero MotoCorp,Haridwar,Job
+2025,Sample Trainee 198,Fitter,Local workshop,Kanpur,Job
+2025,Sample Trainee 199,Fitter,Bajaj,Pune,Job
+2025,Sample Trainee 200,Fitter,L&T,Kanpur,Job
+2025,Sample Trainee 201,Fitter,TVS,Hosur,Job
+2025,Sample Trainee 202,Electrician,Yazaki,Bawal,Apprenticeship
+2025,Sample Trainee 203,Electrician,Tata Motors,Pune,Job
+2025,Sample Trainee 204,Electrician,Hero MotoCorp,Haridwar,Job
+2025,Sample Trainee 205,Electrician,Maruti Suzuki,Manesar,Apprenticeship
+2025,Sample Trainee 206,Electrician,Tata Motors,Pune,Job
+2025,Sample Trainee 207,Electrician,Bajaj,Pune,Apprenticeship
+2025,Sample Trainee 208,Electrician,Honda,Greater Noida,Apprenticeship
+2025,Sample Trainee 209,Electrician,Maruti Suzuki,Manesar,Job
+2025,Sample Trainee 210,Electrician,Yazaki,Bawal,Job
+2025,Sample Trainee 211,Electrician,Motherson,Noida,Job
+2025,Sample Trainee 212,Electrician,Bajaj,Pune,Job
+2025,Sample Trainee 213,Electrician,Tata Motors,Pune,Job
+2025,Sample Trainee 214,Electrician,Honda,Greater Noida,Job
+2025,Sample Trainee 215,Electrician,Hero MotoCorp,Haridwar,Apprenticeship
+2025,Sample Trainee 216,Electrician,Hero MotoCorp,Haridwar,Apprenticeship
+2025,Sample Trainee 217,Electrician,Bajaj,Pune,Job
+2025,Sample Trainee 218,Electrician,L&T,Kanpur,Job
+2025,Sample Trainee 219,Electrician,Bajaj,Pune,Job
+2025,Sample Trainee 220,Sewing Technology,Local workshop,Kanpur,Apprenticeship
+2025,Sample Trainee 221,Sewing Technology,Yazaki,Bawal,Job
+2025,Sample Trainee 222,Sewing Technology,Bajaj,Pune,Apprenticeship
+2025,Sample Trainee 223,Sewing Technology,Tata Motors,Pune,Job
+2025,Sample Trainee 224,Sewing Technology,L&T,Kanpur,Job
+2025,Sample Trainee 225,Sewing Technology,L&T,Kanpur,Job
+2025,Sample Trainee 226,Sewing Technology,Gabriel India Ltd.,Manesar,Apprenticeship
+2025,Sample Trainee 227,Sewing Technology,Local workshop,Kanpur,Job
+2025,Sample Trainee 228,Sewing Technology,Gabriel India Ltd.,Manesar,Job
+2025,Sample Trainee 229,Sewing Technology,Motherson,Noida,Job
+2025,Sample Trainee 230,Sewing Technology,Bajaj,Pune,Job
+2025,Sample Trainee 231,COPA,Honda,Greater Noida,Job
+2025,Sample Trainee 232,COPA,Local workshop,Kanpur,Apprenticeship
+2025,Sample Trainee 233,COPA,Yazaki,Bawal,Job
+2025,Sample Trainee 234,COPA,Hero MotoCorp,Haridwar,Apprenticeship
+2025,Sample Trainee 235,COPA,Local workshop,Kanpur,Job
+2025,Sample Trainee 236,COPA,Bajaj,Pune,Job
+2025,Sample Trainee 237,COPA,Tata Motors,Pune,Apprenticeship

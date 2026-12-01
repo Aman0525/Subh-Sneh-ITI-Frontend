@@ -1,0 +1,28 @@
+.division{
+  margin-left: 120px;
+  margin-right: 120px;
+}
+
+.footer{
+  background-color: #18781B;
+}
+
+.heading{
+  color: #5500FF;
+}
+
+.footerText{
+  color: #DCDCDC;
+}
+
+.hovering:hover{
+  color: #5500FF;
+}
+
+.workInProgress{
+  position: fixed;
+  top: 40%;
+  left: 30%;
+  font-size: 65px;
+  color: white;
+}
