@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Subh Sneh ITI logo">
+<title>Subh Sneh ITI logo</title>
+<defs>
+<linearGradient id="s-hex" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#172554"/><stop offset="1" stop-color="#0d1a45"/></linearGradient>
+<radialGradient id="s-face" cx="0.5" cy="0.38" r="0.68"><stop offset="0" stop-color="#2547b8"/><stop offset="0.55" stop-color="#1e3a8a"/><stop offset="1" stop-color="#172554"/></radialGradient>
+<linearGradient id="s-rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b7be0" stop-opacity="0.9"/><stop offset="0.5" stop-color="#3a5bc7" stop-opacity="0.35"/><stop offset="1" stop-color="#3a5bc7" stop-opacity="0.15"/></linearGradient>
+<radialGradient id="s-glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fbbf24" stop-opacity="0.55"/><stop offset="0.45" stop-color="#f97316" stop-opacity="0.16"/><stop offset="1" stop-color="#f97316" stop-opacity="0"/></radialGradient>
+<linearGradient id="s-flameL" x1="0" y1="1" x2="0.2" y2="0"><stop offset="0" stop-color="#f59e0b"/><stop offset="0.6" stop-color="#f97316"/><stop offset="1" stop-color="#ea580c"/></linearGradient>
+<linearGradient id="s-flameR" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff7db"/><stop offset="0.45" stop-color="#fde68a"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+<linearGradient id="s-bowl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dc2626"/><stop offset="1" stop-color="#991b1b"/></linearGradient>
+<linearGradient id="s-oil" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f59e0b"/><stop offset="0.5" stop-color="#fde68a"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+</defs>
+<path d="M228,20.17A56,56 0 0 1 284,20.17L446.24,113.83A56,56 0 0 1 474.24,162.33L474.24,349.67A56,56 0 0 1 446.24,398.17L284,491.83A56,56 0 0 1 228,491.83L65.76,398.17A56,56 0 0 1 37.76,349.67L37.76,162.33A56,56 0 0 1 65.76,113.83Z" fill="#ffffff"/>
+<path d="M234.5,42.41A43,43 0 0 1 277.5,42.41L430.22,130.59A43,43 0 0 1 451.72,167.83L451.72,344.17A43,43 0 0 1 430.22,381.41L277.5,469.59A43,43 0 0 1 234.5,469.59L81.78,381.41A43,43 0 0 1 60.28,344.17L60.28,167.83A43,43 0 0 1 81.78,130.59Z" fill="url(#s-face)"/>
+<circle cx="256" cy="240" r="170" fill="url(#s-glow)"/>
+<g transform="translate(256 258) scale(1.24) translate(-256 -250)">
+<path d="M226,378H286L292,392Q293,396 289,396H223Q219,396 220,392Z" fill="#991b1b"/>
+<path d="M156,312 Q256,340 356,312 C346,354 306,384 256,384 C206,384 166,354 156,312Z" fill="url(#s-bowl)"/>
+<ellipse cx="256" cy="321" rx="74" ry="9" fill="url(#s-oil)"/>
+<path d="M256,326C288.4,326 310,294.92 310,259.4C310,192.8 275.72,152.84 266,104C239,161.72 202,201.68 202,259.4C202,294.92 223.6,326 256,326Z" fill="url(#s-flameR)"/>
+<path d="M266,104C239,161.72 202,201.68 202,259.4C202,294.92 223.6,326 256,326C300.01,290.04 269.99,262.06 250.01,232.09C225.98,195.91 245.74,149.95 266,104Z" fill="url(#s-flameL)"/>
+</g>
+</svg>
