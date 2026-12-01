@@ -5,12 +5,12 @@ Header/footer are copied from index.html so all pages stay in sync. Facts come f
 the institute's own slides; no new claims are added."""
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from sitekit import contact_bar, set_lang_switch, course_schema, head_meta, og_image_for, CSS_VERSION  # noqa: E402
+from sitekit import contact_bar, set_lang_switch, course_schema, head_meta, og_image_for, CSS_VERSION, footer_variants  # noqa: E402
 import html as _html  # noqa: E402
 
 SITE = sys.argv[1]
 BASE = "https://subhsnehiti.com/"
-FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfdwGVOtK95gRda1cdujwfuSCpNZWTw3n0s60mVsEj6oNirhw/viewform"
+FORM = "admission-enquiry.html"  # on-site enquiry form; trade pages add ?trade=<name> so the trade is ticked
 MAPS = "https://www.google.com/maps/search/?api=1&query=Subhsneh+Pvt.+ITI%2C+Govind+Nagar%2C+Kanpur"
 ADDRESS = "126/28 S Block, Govind Nagar, Kanpur - 208006 (near Nandlal Chauraha)"
 RS = "&#8377;"
@@ -18,7 +18,7 @@ RS = "&#8377;"
 # ---------------------------------------------------------------- shared parts from the homepage
 home = open(os.path.join(SITE, "index.html"), encoding="utf-8").read()
 header = home[home.index('    <div class="bg-red-600'):home.index("</header>") + len("</header>")]
-footer = home[home.index('<footer class="bg-gray-900'):home.index("</footer>") + len("</footer>")]
+footer = footer_variants(home[home.index('<footer class="bg-gray-900'):home.index("</footer>") + len("</footer>")])[0]  # with the Google map
 style = re.search(r"(?s)<style>.*?</style>", home).group(0)
 assert header.count('href="#"') == 2
 header = header.replace('href="#"', 'href="/"')
@@ -301,7 +301,7 @@ def build(rel, t):
             <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mt-5 mb-5 hero-in hero-in-2">ITI <span class="text-gradient">{word}</span> Course in Kanpur</h1>
             <p class="text-lg md:text-xl text-blue-100 leading-relaxed mb-8 max-w-xl hero-in hero-in-3">{t["lead"]}</p>
             <div class="flex flex-wrap gap-3 hero-in hero-in-4">
-                <a href="{FORM}" target="_blank" rel="noopener" class="btn-shine inline-flex items-center gap-2 bg-red-600 hover:bg-red-500 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-red-900/40 hover:-translate-y-0.5 transition">{ic("form", "w-5 h-5")}Apply online</a>
+                <a href="{FORM}?trade={rel[:-5]}" class="btn-shine inline-flex items-center gap-2 bg-red-600 hover:bg-red-500 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-red-900/40 hover:-translate-y-0.5 transition">{ic("form", "w-5 h-5")}Apply online</a>
                 <a href="tel:+918840315353" class="inline-flex items-center gap-2 bg-white text-blue-900 font-bold px-6 py-3.5 rounded-xl shadow-lg hover:bg-blue-50 hover:-translate-y-0.5 transition">{ic("phone", "w-5 h-5")}Call 8840315353</a>
             </div>
             <p class="flex items-start gap-2 text-blue-200 text-sm mt-6 hero-in hero-in-4">{ic("pin", "w-5 h-5 flex-shrink-0")}<span>Subh Sneh Private ITI, {ADDRESS}</span></p>
@@ -582,7 +582,7 @@ def build(rel, t):
                     <p class="text-white text-lg flex items-start gap-2">{ic("pin", "w-6 h-6 flex-shrink-0")}<span>Visit us at {ADDRESS}, or call 8840315353, 7668045002 or 6388880489.</span></p>
                 </div>
                 <div class="flex flex-col sm:flex-row lg:flex-col gap-3">
-                    <a href="{FORM}" target="_blank" rel="noopener" class="btn-shine inline-flex items-center justify-center gap-2 bg-white text-red-700 font-extrabold px-6 py-3.5 rounded-xl shadow-lg hover:-translate-y-0.5 transition">{ic("form", "w-5 h-5")}Apply online</a>
+                    <a href="{FORM}?trade={rel[:-5]}" class="btn-shine inline-flex items-center justify-center gap-2 bg-white text-red-700 font-extrabold px-6 py-3.5 rounded-xl shadow-lg hover:-translate-y-0.5 transition">{ic("form", "w-5 h-5")}Apply online</a>
                     <a href="tel:+918840315353" class="inline-flex items-center justify-center gap-2 bg-blue-950 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg hover:bg-blue-900 hover:-translate-y-0.5 transition">{ic("phone", "w-5 h-5")}Call 8840315353</a>
                     <a href="{MAPS}" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 border-2 border-white/70 text-white font-bold px-6 py-3 rounded-xl hover:bg-white/10 transition">{ic("map", "w-5 h-5")}Get directions</a>
                 </div>

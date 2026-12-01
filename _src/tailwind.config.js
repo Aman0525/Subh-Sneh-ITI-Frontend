@@ -10,7 +10,7 @@
 module.exports = {
   content: {
     relative: true,
-    files: ['../*.html', '../Gallery/*.html', './preview/*.html', '../all/data-sections.js'],
+    files: ['../*.html', '../Gallery/*.html', './preview/*.html', '../all/data-sections.js', '../all/forms.js'],
   },
   theme: { extend: {} },
   plugins: [],

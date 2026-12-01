@@ -176,10 +176,11 @@ HI_OTHERS = {"fitter-hindi.html": ("फिटर", "2 वर्ष, 10वीं 
 
 
 def hindi_trade(rel_path, t):
+    enq = f"{FORM}?trade={rel_path.split('-')[0]}"  # tick this trade on the enquiry form
     others = [(h, a, b, i) for h, (a, b, i) in HI_OTHERS.items() if h != rel_path]
     badges = [ic("calendar", "w-4 h-4 text-yellow-300") + "एडमिशन 2027-28: जून – 28 अगस्त", ic("badge", "w-4 h-4 text-yellow-300") + ("NCVT मान्यता" if t["icon"] != "scissors" else "आईटीआई वोकेशनल ट्रेड"),
               ic("users", "w-4 h-4 text-yellow-300") + "लड़कियों और लड़कों के लिए"]
-    body = (hero(t["word"], [HI_HOME, HI_CRUMB], "ट्रेड", t["h1"], t["lead"], img=t["hero"], badges=badges, overlap=True, floats=t["floats"], lang="hi")
+    body = (hero(t["word"], [HI_HOME, HI_CRUMB], "ट्रेड", t["h1"], t["lead"], img=t["hero"], badges=badges, overlap=True, floats=t["floats"], lang="hi", form=enq)
             + overlap(fact_cards(t["facts"]))
             + section(img_text(t["slide"][0], t["slide"][1], eyebrow("ट्रेड के बारे में") + f'<h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-6">{t["about_title"]}</h2>' + checks(t["about"]), t["slide"][2], t["slide"][3]))
             + section(heading("सिलेबस", "आप क्या सीखेंगे") + chips(t["learn"], t["icon"]), bg="white")
@@ -193,7 +194,7 @@ def hindi_trade(rel_path, t):
             + section(heading("फोटो", "हमारी वर्कशॉप और लैब") + photos(t["gallery"]), bg="white")
             + section(heading("क्यों चुनें", "शुभ स्नेह आईटीआई क्यों?") + cards(t["why"], cols="sm:grid-cols-2 lg:grid-cols-4"))
             + section(heading("सवाल-जवाब", "अक्सर पूछे जाने वाले प्रश्न") + faq(t["faq"]), bg="white", narrow=True)
-            + cta("आज ही एडमिशन के लिए संपर्क करें", text="हमसे मिलें: 126/28 एस ब्लॉक, गोविंद नगर, कानपुर – 208006 (नंदलाल चौराहे के पास), या कॉल करें 8840315353, 7668045002, 6388880489।", lang="hi")
+            + cta("आज ही एडमिशन के लिए संपर्क करें", text="हमसे मिलें: 126/28 एस ब्लॉक, गोविंद नगर, कानपुर – 208006 (नंदलाल चौराहे के पास), या कॉल करें 8840315353, 7668045002, 6388880489।", lang="hi", form=enq)
             + related(others + [(t["en"], "English में पढ़ें", "Read this page in English", "chat"), ("hindi.html", "हिंदी होम", "शुभ स्नेह आईटीआई की पूरी जानकारी", "star"),
                                 ("iti-ke-baad-kya-kare.html", "आईटीआई के बाद क्या करें?", "करियर गाइड", "trend"), ("contact.html", "संपर्क और पता", "मैप और रास्ता", "pin")], title="और जानकारी"))
     dur, prereq, cred = HI_COURSE[rel_path]
@@ -717,7 +718,7 @@ ABOUT_FAQ = [
     ("Who is the principal of Subh Sneh ITI?", "Sneh Sachan is the principal of Subh Sneh Private ITI."),
     ("Where is Subh Sneh ITI?", "126/28 S Block, Govind Nagar, Kanpur, Uttar Pradesh 208006, near Nandlal Chauraha. It is about 1 km from Govindpuri railway station, 1.5 km from Baradevi metro station and 5 km from Kanpur Central."),
     ("Is Subh Sneh ITI the same as NSTI Kanpur in Govind Nagar?", "No. Subh Sneh Private ITI is a private ITI at 126/28 S Block, near Nandlal Chauraha. NSTI Kanpur (National Skill Training Institute) is a separate central government institute near CTI Chauraha."),
-    ("How can I contact Subh Sneh ITI?", "Call or WhatsApp 8840315353 (also 7668045002 and 6388880489), email subhsnehiti@gmail.com, or visit the office from Monday to Saturday, 10:00 AM to 5:30 PM."),
+    ("How can I contact Subh Sneh ITI?", "Call 8840315353 (also 7668045002 and 6388880489) or WhatsApp 6388880489, email subhsnehiti@gmail.com, or visit the office from Monday to Saturday, 10:00 AM to 5:30 PM."),
 ]
 ABOUT_FACTS = [
     ("Full name", "Subh Sneh Private ITI (SUBH SNEH I.T.I.)"),
@@ -733,7 +734,7 @@ ABOUT_FACTS = [
     ("Scholarship", 'The UP Government scholarship reimburses approximately the whole tuition fee for eligible students. <a href="gov_scholarship.html" class="text-blue-700 font-bold underline">Scholarship</a>'),
     ("Address", "126/28 S Block, Govind Nagar, Kanpur, Uttar Pradesh 208006 (near Nandlal Chauraha)"),
     ("How to reach", "About 1 km from Govindpuri railway station, 1.5 km from Baradevi metro and 5 km from Kanpur Central"),
-    ("Phone", '<a href="tel:+918840315353" class="font-bold text-blue-800">8840315353</a> (also WhatsApp), 7668045002, 6388880489'),
+    ("Phone", '<a href="tel:+918840315353" class="font-bold text-blue-800">8840315353</a>, 7668045002, 6388880489'), ("WhatsApp", '<a href="https://wa.me/916388880489" class="font-bold text-blue-800">6388880489</a>'),
     ("Email", '<a href="mailto:subhsnehiti@gmail.com" class="font-bold text-blue-800">subhsnehiti@gmail.com</a>'),
     ("Office hours", "Monday to Saturday, 10:00 AM to 5:30 PM"),
 ]
@@ -790,6 +791,245 @@ def not_found_page():
     return re.sub(r'\b(href|src)="(?!https?:|/|#|tel:|mailto:|data:|javascript:)', r'\1="/', doc)
 
 
+# ====================================================================== admission enquiry form (replaced the Google Form on 2026-12-02)
+# Saved to the institute's Google Sheet by all/forms.js + the Apps Script in _src/forms/ (see _src/forms/SETUP.md).
+# The option values below are what lands in the sheet; keep them in step with ALLOWED in _src/forms/apps-script/Code.gs.
+ENQ_TRADES = [("Fitter", "Fitter", "फिटर", "2 years · class 10 pass", "wrench"),
+              ("Electrician", "Electrician", "इलेक्ट्रीशियन", "2 years · class 10 pass", "bolt"),
+              ("Sewing Technology", "Sewing Technology", "सीविंग टेक्नोलॉजी", "1 year · class 8 pass", "scissors"),
+              ("COPA", "COPA (Computer)", "कोपा (कंप्यूटर)", "1 year · class 10 pass", "desktop"),
+              ("Not sure", "Not sure yet", "अभी तय नहीं", "Help me choose", "chat")]
+ENQ_CLASSES = [("Class 8 pass", "8वीं पास"), ("Class 10 pass", "10वीं पास"), ("Class 12 pass", "12वीं पास"),
+               ("Diploma / graduate", "डिप्लोमा / ग्रेजुएट"), ("Appearing in class 10 or 12", "परीक्षा दे रहे हैं")]
+ENQ_TOPICS = [("Admission & eligibility", "एडमिशन और योग्यता"), ("Fees & scholarship", "फीस और छात्रवृत्ति"), ("Trade & course details", "ट्रेड और कोर्स"),
+              ("Placement & jobs", "प्लेसमेंट और नौकरी"), ("Campus & facilities", "कैंपस और सुविधाएँ")]
+ENQ_FAQ = [("Is this the final admission?", "No. This form is an enquiry. After you send it, our admission team calls you, answers your questions and helps you take admission online on the "
+            "UP SCVT portal (ITI code 2728) or for a management seat at the institute."),
+           ("Do I have to pay anything to fill this form?", "No. Filling the enquiry form is free."),
+           ("When will the institute call me?", "Within one working day, Monday to Saturday between 10 AM and 5:30 PM. You can also call 8840315353 or send a WhatsApp message to 6388880489."),
+           ("Can I fill the form in Hindi?", 'Yes. You can type your name and address in Hindi or English. <span lang="hi">हाँ, आप नाम और पता हिंदी में भी लिख सकते हैं।</span>')]
+
+_INP = ("ss-input w-full px-4 py-3 border border-gray-300 bg-gray-50 text-gray-900 placeholder-gray-400 focus:outline-none "
+        "focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 focus:bg-white transition")
+_LBL = "block font-bold text-gray-900"
+
+
+def _hi(text):
+    return f'<span lang="hi" class="block text-sm font-medium text-gray-500">{text}</span>'
+
+
+def _err(fid, name):
+    return f'<p id="{fid}" data-err="{name}" class="hidden mt-1.5 text-sm font-semibold text-red-600" hidden></p>'
+
+
+def _pill(kind, name, value, hi=None, checked=False):
+    hi_html = f' <span lang="hi" class="opacity-80 font-medium">· {hi}</span>' if hi else ""
+    return (f'<label class="cursor-pointer"><input type="{kind}" name="{name}" value="{esc(value)}" class="peer sr-only"{" checked" if checked else ""}>'
+            '<span class="inline-block px-4 py-2.5 rounded-full border-2 border-gray-200 bg-white text-gray-700 font-semibold text-sm leading-snug transition '
+            'hover:border-blue-300 peer-checked:border-blue-700 peer-checked:bg-blue-700 peer-checked:text-white peer-focus-visible:ring-4 peer-focus-visible:ring-blue-600/30">'
+            f'{esc(value)}{hi_html}</span></label>')
+
+
+def _trade_card(value, label, hi, sub, icon):
+    return (f'<label class="relative cursor-pointer"><input type="checkbox" name="trades" value="{esc(value)}" class="peer sr-only">'
+            '<span class="flex h-full flex-col gap-0.5 rounded-2xl border-2 border-gray-200 bg-white p-3 md:p-4 transition hover:border-blue-300 '
+            'peer-checked:border-blue-700 peer-checked:bg-blue-50 peer-focus-visible:ring-4 peer-focus-visible:ring-blue-600/30">'
+            f'<span class="w-10 h-10 rounded-xl bg-blue-100 text-blue-800 flex items-center justify-center mb-2">{ic(icon, "w-5 h-5")}</span>'
+            f'<span class="font-extrabold text-gray-900 leading-tight">{label}</span><span lang="hi" class="text-sm text-gray-600">{hi}</span>'
+            f'<span class="text-xs text-gray-500 mt-1">{sub}</span></span>'
+            f'<span class="absolute top-2.5 right-2.5 hidden peer-checked:flex w-6 h-6 rounded-full bg-blue-700 text-white items-center justify-center" aria-hidden="true">{ic("check", "w-4 h-4")}</span></label>')
+
+
+def _phone_input(fid, name, placeholder):
+    return ('<div class="flex mt-2"><span class="inline-flex items-center px-3 rounded-l-xl border border-r-0 border-gray-300 bg-gray-100 text-gray-600 font-semibold" aria-hidden="true">+91</span>'
+            f'<input type="tel" id="{fid}" name="{name}" inputmode="numeric" autocomplete="tel-national" placeholder="{placeholder}" aria-describedby="{fid}-err" class="{_INP} rounded-r-xl min-w-0"></div>'
+            + _err(f"{fid}-err", name))
+
+
+def enquiry_page():
+    hr = '<hr class="my-7 border-gray-100">'
+    badges = "".join(f'<span class="inline-flex items-center gap-1.5 bg-white/10 border border-white/20 backdrop-blur px-3 py-1 rounded-full text-sm font-semibold">{ic(i, "w-4 h-4 text-yellow-300")}{t}</span>'
+                     for i, t in (("check", "Free, no fee"), ("clock", "Takes 2 minutes"), ("chat", 'Hindi or English · <span lang="hi">हिंदी या English</span>')))
+    top = f"""
+<section class="relative overflow-hidden text-white">
+    <div class="absolute inset-0 bg-gradient-to-br from-blue-950 via-blue-900 to-blue-700" aria-hidden="true"></div>
+    <div class="absolute inset-0 hero-pattern" aria-hidden="true"></div>
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-red-500/30 rounded-full blur-3xl" aria-hidden="true"></div>
+    <div class="relative container mx-auto px-4 pt-8 md:pt-12 pb-28 md:pb-36">
+        <nav aria-label="Breadcrumb" class="text-sm text-blue-200 mb-5 hero-in"><a href="/" class="inline-block py-1 px-1 -mx-1 hover:text-white transition">Home</a> <span class="mx-1">&rsaquo;</span> <a href="fee.html" class="inline-block py-1 px-1 -mx-1 hover:text-white transition">Admission</a> <span class="mx-1">&rsaquo;</span> <span class="text-white font-semibold">Enquiry form</span></nav>
+        {eyebrow("Admission 2027-28", dark=True)}
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight hero-in hero-in-2">Admission enquiry form</h1>
+        <p lang="hi" class="text-xl md:text-2xl font-bold text-yellow-300 mt-2 hero-in hero-in-2">एडमिशन पूछताछ फॉर्म</p>
+        <p class="text-lg text-blue-100 leading-relaxed max-w-2xl mt-4 hero-in hero-in-3">Fill in this short form and our admission team will call you back within one working day. Fitter, Electrician, Sewing Technology and COPA.</p>
+        <div class="flex flex-wrap gap-2 mt-6 hero-in hero-in-4">{badges}</div>
+    </div>
+    <svg class="absolute -bottom-px left-0 w-full h-12 md:h-20 text-gray-50" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0,48 C240,84 480,84 720,58 C960,32 1200,14 1440,38 L1440,80 L0,80 Z"/></svg>
+</section>"""
+
+    fields = f"""
+            <div data-ss-fields>
+                <div class="mb-6"><h2 class="text-2xl md:text-3xl font-extrabold text-gray-900">Your details</h2>
+                    <p class="text-gray-600 text-sm mt-1">Fields marked <span class="text-red-600 font-bold">*</span> are required · <span lang="hi"><span class="text-red-600 font-bold">*</span> वाले खाने ज़रूरी हैं</span></p></div>
+                <div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label for="enq-website">Website</label><input type="text" id="enq-website" name="website" tabindex="-1" autocomplete="off"></div>
+                <div class="grid sm:grid-cols-2 gap-5">
+                    <div class="sm:col-span-2">
+                        <label for="enq-name" class="{_LBL}">Student&rsquo;s full name <span class="text-red-600">*</span>{_hi("छात्र का पूरा नाम")}</label>
+                        <input type="text" id="enq-name" name="name" autocomplete="name" autocapitalize="words" spellcheck="false" maxlength="60" placeholder="e.g. Ramesh Kumar" aria-describedby="enq-name-err" class="{_INP} rounded-xl mt-2">
+                        {_err("enq-name-err", "name")}
+                    </div>
+                    <div>
+                        <label for="enq-mobile" class="{_LBL}">Mobile number <span class="text-red-600">*</span>{_hi("मोबाइल नंबर")}</label>
+                        {_phone_input("enq-mobile", "mobile", "10-digit mobile number")}
+                    </div>
+                    <fieldset>
+                        <legend class="{_LBL}">Who is filling this form?{_hi("यह फॉर्म कौन भर रहा है?")}</legend>
+                        <div class="flex flex-wrap gap-2 mt-2">{_pill("radio", "role", "Student", "छात्र", checked=True)}{_pill("radio", "role", "Parent / guardian", "अभिभावक")}</div>
+                    </fieldset>
+                    <div class="sm:col-span-2">
+                        <label class="inline-flex items-start gap-3 cursor-pointer"><input type="checkbox" name="wa_same" checked class="mt-0.5 w-5 h-5 accent-green-700 flex-shrink-0"><span class="text-gray-800">WhatsApp is on this same number<span lang="hi" class="block text-sm text-gray-500">इसी नंबर पर व्हाट्सऐप है</span></span></label>
+                        <div data-ss-wa-field class="hidden mt-4 max-w-sm" hidden>
+                            <label for="enq-whatsapp" class="{_LBL}">WhatsApp number <span class="text-red-600">*</span>{_hi("व्हाट्सऐप नंबर")}</label>
+                            {_phone_input("enq-whatsapp", "whatsapp", "10-digit WhatsApp number")}
+                        </div>
+                    </div>
+                </div>
+                {hr}
+                <fieldset data-group="trades" aria-describedby="enq-trades-err">
+                    <legend class="{_LBL}">Which trade do you want to join? <span class="text-red-600">*</span>{_hi("आप कौन सा ट्रेड करना चाहते हैं? (एक से ज़्यादा चुन सकते हैं)")}</legend>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 mt-3">{"".join(_trade_card(*t) for t in ENQ_TRADES)}</div>
+                    {_err("enq-trades-err", "trades")}
+                </fieldset>
+                <fieldset data-group="qualification" role="radiogroup" aria-describedby="enq-qualification-err" class="mt-6">
+                    <legend class="{_LBL}">Highest class passed <span class="text-red-600">*</span>{_hi("आपने कौन सी कक्षा पास की है?")}</legend>
+                    <div class="flex flex-wrap gap-2 mt-3">{"".join(_pill("radio", "qualification", v, h) for v, h in ENQ_CLASSES)}</div>
+                    {_err("enq-qualification-err", "qualification")}
+                </fieldset>
+                <div data-ss-hint class="hidden mt-5 flex gap-3 rounded-2xl bg-amber-50 border border-amber-200 p-4 text-amber-900" hidden>
+                    {ic("bulb", "w-6 h-6 flex-shrink-0")}<p><strong>Fitter, Electrician and COPA need class 10 pass</strong> (Fitter and Electrician with Science). With class 8 pass you can join Sewing Technology. We will guide you on the call.
+                    <span lang="hi" class="block mt-1 text-sm">फिटर, इलेक्ट्रीशियन और कोपा के लिए 10वीं पास होना ज़रूरी है। 8वीं पास छात्र सीविंग टेक्नोलॉजी में एडमिशन ले सकते हैं।</span></p>
+                </div>
+                {hr}
+                <div class="grid sm:grid-cols-3 gap-5">
+                    <div class="sm:col-span-2">
+                        <label for="enq-address" class="{_LBL}">Village / area and city <span class="text-red-600">*</span>{_hi("गाँव / मोहल्ला और शहर")}</label>
+                        <input type="text" id="enq-address" name="address" autocomplete="address-line1" maxlength="200" placeholder="e.g. Govind Nagar, Kanpur" aria-describedby="enq-address-err" class="{_INP} rounded-xl mt-2">
+                        {_err("enq-address-err", "address")}
+                    </div>
+                    <div>
+                        <label for="enq-pin" class="{_LBL}">PIN code <span class="font-normal text-gray-500">(optional)</span>{_hi("पिन कोड (वैकल्पिक)")}</label>
+                        <input type="text" id="enq-pin" name="pin" inputmode="numeric" autocomplete="postal-code" maxlength="6" placeholder="208006" aria-describedby="enq-pin-err" class="{_INP} rounded-xl mt-2">
+                        {_err("enq-pin-err", "pin")}
+                    </div>
+                </div>
+                {hr}
+                <fieldset>
+                    <legend class="{_LBL}">What would you like to know? <span class="font-normal text-gray-500">(optional)</span>{_hi("आप क्या जानना चाहते हैं? (वैकल्पिक)")}</legend>
+                    <div class="flex flex-wrap gap-2 mt-3">{"".join(_pill("checkbox", "topics", v, h) for v, h in ENQ_TOPICS)}</div>
+                </fieldset>
+                <div class="grid sm:grid-cols-3 gap-5 mt-6">
+                    <div class="sm:col-span-2">
+                        <label for="enq-message" class="{_LBL}">Your question <span class="font-normal text-gray-500">(optional)</span>{_hi("आपका सवाल (वैकल्पिक)")}</label>
+                        <textarea id="enq-message" name="message" rows="3" maxlength="1000" aria-describedby="enq-message-err" class="{_INP} rounded-xl mt-2" placeholder="Type in Hindi or English"></textarea>
+                        {_err("enq-message-err", "message")}
+                    </div>
+                    <div>
+                        <label for="enq-time" class="{_LBL}">Best time to call{_hi("कॉल करने का सही समय")}</label>
+                        <select id="enq-time" name="call_time" class="{_INP} rounded-xl mt-2">
+                            <option value="Any time">Any time · कभी भी</option>
+                            <option value="Morning (10 AM - 1 PM)">Morning, 10 AM &ndash; 1 PM · सुबह</option>
+                            <option value="Afternoon (1 PM - 5:30 PM)">Afternoon, 1 &ndash; 5:30 PM · दोपहर</option>
+                        </select>
+                    </div>
+                </div>
+                {hr}
+                <div class="rounded-2xl bg-gray-50 border border-gray-200 p-4">
+                    <label class="flex items-start gap-3 cursor-pointer"><input type="checkbox" name="consent" aria-describedby="enq-consent-err" class="mt-0.5 w-5 h-5 accent-blue-800 flex-shrink-0"><span class="text-gray-800">I agree that Subh Sneh ITI may call me or send me a WhatsApp message about admission. <span class="text-red-600">*</span><span lang="hi" class="block text-sm text-gray-600">मैं सहमत हूँ कि शुभ स्नेह आईटीआई एडमिशन के बारे में मुझे कॉल या व्हाट्सऐप कर सकता है।</span></span></label>
+                    {_err("enq-consent-err", "consent")}
+                </div>
+                <div data-ss-fail class="hidden mt-5 rounded-2xl bg-amber-50 border border-amber-200 p-4 text-amber-900" role="alert" hidden>
+                    <p class="font-bold">Your enquiry could not be sent right now. · <span lang="hi">अभी नहीं भेजा जा सका।</span></p>
+                    <p class="text-sm mt-1">Check your internet and press the button again, or send the same details on WhatsApp with one tap.</p>
+                    <a data-ss-wa-fail href="{wa_url()}" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-2 bg-green-700 hover:bg-green-600 text-white font-bold px-5 py-3 rounded-xl">{wa_icon()}Send on WhatsApp</a>
+                </div>
+                <div class="mt-6 flex flex-col sm:flex-row sm:items-center gap-4">
+                    <button type="submit" data-ss-submit class="btn-shine inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-500 disabled:opacity-70 disabled:cursor-wait text-white font-extrabold text-lg px-8 py-4 rounded-xl shadow-lg shadow-red-900/20 transition">
+                        <svg data-ss-spinner class="hidden w-5 h-5 animate-spin" hidden viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3" opacity=".3"/><path d="M22 12a10 10 0 00-10-10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+                        <span data-ss-label data-wa-label="Send on WhatsApp · व्हाट्सऐप पर भेजें">Submit enquiry · भेजें</span>
+                    </button>
+                    <p class="text-sm text-gray-500 flex gap-2 items-start">{ic("shield", "w-5 h-5 flex-shrink-0 text-green-700")}<span>Your details are used only to contact you about admission. We never share or sell them.</span></p>
+                </div>
+                <p data-ss-wa-note class="hidden mt-3 text-sm text-gray-600" hidden>WhatsApp will open with your details already typed. Just press Send. <span lang="hi">व्हाट्सऐप में आपकी जानकारी लिखी हुई खुलेगी, बस Send दबाएँ।</span></p>
+            </div>"""
+
+    done = f"""
+            <div data-ss-done class="hidden text-center py-4 md:py-8" hidden>
+                <span class="mx-auto w-16 h-16 rounded-full bg-green-100 text-green-700 flex items-center justify-center mb-4">{ic("check", "w-8 h-8")}</span>
+                <h2 data-ss-focus class="text-2xl md:text-3xl font-extrabold text-gray-900 outline-none">Thank you! We have received your enquiry.</h2>
+                <p lang="hi" class="text-lg font-bold text-blue-900 mt-1">धन्यवाद! आपकी जानकारी हमें मिल गई है।</p>
+                <p data-ss-ref-row class="hidden mt-5 inline-flex flex-col items-center rounded-2xl bg-blue-50 border border-blue-100 px-6 py-3" hidden><span class="text-xs uppercase tracking-wider text-gray-500">Enquiry number · <span lang="hi">पूछताछ नंबर</span></span><strong data-ss-ref class="text-2xl font-extrabold text-blue-900 tracking-wide"></strong></p>
+                <p class="text-gray-700 mt-5 max-w-lg mx-auto">Our admission team will call you on <strong data-ss-mobile-out></strong> within one working day (Monday to Saturday, 10 AM to 5:30 PM).</p>
+                <p class="text-sm text-gray-500 mt-3 max-w-lg mx-auto">This is an enquiry, not the final admission. We will help you take admission on the UP SCVT portal (ITI code 2728) or for a management seat.</p>
+                <div class="flex flex-wrap justify-center gap-3 mt-6">
+                    <a data-ss-wa href="{wa_url()}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-green-700 hover:bg-green-600 text-white font-bold px-5 py-3 rounded-xl shadow">{wa_icon()}Also send on WhatsApp</a>
+                    <a href="downloads.html" class="inline-flex items-center gap-2 bg-white text-blue-900 border-2 border-blue-200 hover:border-blue-400 font-bold px-5 py-2.5 rounded-xl">{ic("download", "w-5 h-5")}Download prospectus</a>
+                </div>
+            </div>
+            <div data-ss-wa-panel class="hidden text-center py-4 md:py-8" hidden>
+                <span class="mx-auto w-16 h-16 rounded-full bg-green-100 text-green-700 flex items-center justify-center mb-4">{wa_icon("w-8 h-8")}</span>
+                <h2 data-ss-focus class="text-2xl md:text-3xl font-extrabold text-gray-900 outline-none">One last step: send it on WhatsApp</h2>
+                <p lang="hi" class="text-lg font-bold text-blue-900 mt-1">आखिरी कदम: व्हाट्सऐप पर भेजें</p>
+                <p class="text-gray-700 mt-4 max-w-lg mx-auto">WhatsApp opens with your details already typed. Press <strong>Send</strong> there and our admission team will call you on <strong data-ss-mobile-out></strong>.</p>
+                <a data-ss-wa href="{wa_url()}" target="_blank" rel="noopener" class="mt-6 inline-flex items-center gap-2 bg-green-700 hover:bg-green-600 text-white font-extrabold text-lg px-7 py-4 rounded-xl shadow-lg">{wa_icon("w-6 h-6")}Send on WhatsApp</a>
+                <p class="text-sm text-gray-500 mt-4">No WhatsApp? Call <a href="tel:+918840315353" class="font-bold text-blue-800">8840315353</a>.</p>
+            </div>"""
+
+    steps_html = "".join(f"""
+                    <li class="flex gap-3"><span class="w-8 h-8 rounded-full bg-blue-900 text-white font-bold flex items-center justify-center flex-shrink-0">{n}</span>
+                        <div><p class="font-bold text-gray-900">{t}</p><p class="text-sm text-gray-600">{d}</p></div></li>""" for n, t, d in (
+        (1, "We call you", "Within one working day, Monday to Saturday, 10 AM to 5:30 PM."),
+        (2, "Visit the campus", "See the workshops and labs and clear your doubts with our instructors."),
+        (3, "Take admission", 'Online on the UP SCVT portal (ITI code 2728), or a management seat at the institute. <a href="fee.html" class="font-bold text-blue-800 underline">Admission &amp; fees</a>')))
+    side = f"""
+        <aside class="lg:col-span-4 space-y-5">
+            <div class="reveal bg-white rounded-3xl shadow-xl p-6">
+                <h2 class="text-xl font-extrabold text-gray-900 mb-4">What happens next</h2>
+                <ol class="space-y-4">{steps_html}
+                </ol>
+            </div>
+            <div class="reveal reveal-d1 bg-gradient-to-br from-blue-950 to-blue-800 text-white rounded-3xl shadow-xl p-6">
+                <h2 class="text-xl font-extrabold">Prefer to talk?</h2>
+                <p class="text-blue-100 text-sm mt-1">Call or WhatsApp the admission office. <span lang="hi">कॉल या व्हाट्सऐप करें।</span></p>
+                <div class="grid gap-3 mt-4">
+                    <a href="tel:+918840315353" class="inline-flex items-center justify-center gap-2 bg-white text-blue-900 font-bold px-5 py-3 rounded-xl hover:bg-blue-50 transition">{ic("phone", "w-5 h-5")}Call 8840315353</a>
+                    <a href="{wa_url()}" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-green-600 hover:bg-green-500 text-white font-bold px-5 py-3 rounded-xl transition">{wa_icon()}Chat on WhatsApp</a>
+                </div>
+            </div>
+            <div class="reveal reveal-d2 bg-white rounded-3xl shadow-xl p-6">
+                <h2 class="text-xl font-extrabold text-gray-900 mb-4">Keep these ready for admission</h2>
+                <ul class="space-y-3 text-gray-700">{"".join(f'<li class="flex gap-3"><span class="mt-0.5 w-6 h-6 flex-shrink-0 rounded-full bg-green-100 text-green-700 flex items-center justify-center">{ic("check", "w-4 h-4")}</span><span>{x}</span></li>' for x in ("Aadhaar card", "Class 10 marksheet (class 8 for Sewing Technology)", "4 passport-size photos"))}</ul>
+                <a href="downloads.html" class="inline-flex items-center gap-1 mt-4 font-bold text-blue-800 hover:text-red-600">Full checklist and prospectus {ic("arrow", "w-4 h-4")}</a>
+            </div>
+        </aside>"""
+
+    main = f"""
+<section class="relative z-10 -mt-20 md:-mt-28 container mx-auto px-4">
+    <div class="grid lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+        <div class="lg:col-span-8 relative bg-white rounded-3xl shadow-2xl border-t-4 border-red-600 p-5 sm:p-8">
+            <form data-ss-form="enquiry" novalidate>{fields}{done}
+            </form>
+            <noscript><p class="mt-4 rounded-2xl bg-amber-50 border border-amber-200 p-4 text-amber-900">This form needs JavaScript. Please call <a href="tel:+918840315353" class="font-bold">8840315353</a> or WhatsApp us.</p></noscript>
+        </div>{side}
+    </div>
+</section>"""
+    body = (top + main
+            + section(heading("Questions", "About this form") + faq(ENQ_FAQ), narrow=True)
+            + f'\n<script src="{FORMS_JS}" defer></script>')
+    return page(site, "admission-enquiry.html", [HOME, CR_ADM, ("Enquiry form", None)], body,
+                schema=[faq_schema(ENQ_FAQ)],
+                title="Admission Enquiry Form 2027-28 | Subh Sneh ITI Kanpur",
+                desc="Fill the Subh Sneh Private ITI admission enquiry form for 2027-28 in 2 minutes: Fitter, Electrician, Sewing Technology and COPA. Our team will call you back.")
+
+
 # ====================================================================== build
 if __name__ == "__main__":
     for rel_path, t in HT.items():
@@ -802,5 +1042,6 @@ if __name__ == "__main__":
     for p in PAYMENTS:
         write(p["rel"], pay_page(p))
     write("about.html", about_page())
+    write("admission-enquiry.html", enquiry_page())
     write("404.html", not_found_page())
     # sitemap.xml is written by _src/make_sitemap.py (run it last)

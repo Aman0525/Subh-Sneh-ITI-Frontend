@@ -112,7 +112,7 @@ Copy this block exactly:
 ```
 Subh Sneh Private ITI
 126/28 S Block, Govind Nagar, Kanpur, Uttar Pradesh 208006 (near Nandlal Chauraha)
-Phone: +91 8840315353 (also WhatsApp) | Email: subhsnehiti@gmail.com
+Phone: +91 8840315353 | WhatsApp: +91 6388880489 | Email: subhsnehiti@gmail.com
 Website: https://subhsnehiti.com/
 Hours: Monday to Saturday, 10:00 AM to 5:30 PM
 ```

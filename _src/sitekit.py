@@ -3,7 +3,7 @@ Header and footer are copied from index.html at build time so every page matches
 import json, os, re
 
 BASE = "https://subhsnehiti.com/"
-FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfdwGVOtK95gRda1cdujwfuSCpNZWTw3n0s60mVsEj6oNirhw/viewform"
+FORM = "admission-enquiry.html"  # on-site enquiry form (built by build_extra.py, script all/forms.js); was a Google Form until 2026-12-02
 MAPS = "https://www.google.com/maps/search/?api=1&query=Subhsneh+Pvt.+ITI%2C+Govind+Nagar%2C+Kanpur"
 ADDRESS = "126/28 S Block, Govind Nagar, Kanpur - 208006 (near Nandlal Chauraha)"
 RS = "&#8377;"
@@ -11,8 +11,10 @@ LABELS = {
     "en": {"apply": "Apply online", "call": "Call 8840315353", "call_short": "Call", "apply_short": "Apply", "wa": "Chat on WhatsApp", "directions": "Get directions", "eyebrow_place": "Placements"},
     "hi": {"apply": "ऑनलाइन आवेदन करें", "call": "कॉल करें 8840315353", "call_short": "कॉल", "apply_short": "आवेदन", "wa": "व्हाट्सऐप पर बात करें", "directions": "रास्ता देखें", "eyebrow_place": "प्लेसमेंट"},
 }
-CSS_VERSION = "20261130"
-WA_NUMBER = "918840315353"
+CSS_VERSION = "20261202b"
+FORMS_JS = "all/forms.js?v=20261202b"  # bump the v= number (here and in index.html) whenever all/forms.js changes
+WA_NUMBER = "916388880489"  # WhatsApp (calls stay on 8840315353)
+WA_DISPLAY = "6388880489"
 WA_TEXT = {"en": "Hello%2C%20I%20want%20information%20about%20ITI%20admission%20at%20Subh%20Sneh%20ITI.",
            "hi": "%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%B6%E0%A5%81%E0%A4%AD%20%E0%A4%B8%E0%A5%8D%E0%A4%A8%E0%A5%87%E0%A4%B9%20%E0%A4%86%E0%A4%88%E0%A4%9F%E0%A5%80%E0%A4%86%E0%A4%88%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%8F%E0%A4%A1%E0%A4%AE%E0%A4%BF%E0%A4%B6%E0%A4%A8%20%E0%A4%95%E0%A5%80%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4"}
 WA_PATH = "M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
@@ -21,6 +23,25 @@ WA_PATH = "M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.6
 # ------------------------------------------------------------------ language toggle (EN | हिंदी) in the header
 # English page -> its Hindi version. English pages without one switch to the Hindi home page;
 # Hindi pages without an English pair switch to the English home page.
+# ---- location: Google Maps listing "Subh Sneh ITI" (place id below) and the route map image
+PLACE_ID = "ChIJ0e5AnpBHnDkRWM5Lm9W4IFk"
+DIRECTIONS = "https://www.google.com/maps/dir/?api=1&amp;destination=Subh+Sneh+ITI%2C+Govind+Nagar%2C+Kanpur&amp;destination_place_id=ChIJ0e5AnpBHnDkRWM5Lm9W4IFk"
+GMAP_EMBED = "https://maps.google.com/maps?q=Subhsneh+Pvt.+ITI,+Govind+Nagar,+Kanpur&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+GREVIEWS = "https://search.google.com/local/reviews?placeid=" + PLACE_ID
+MAP_ALT = ("Route map to Subh Sneh ITI, 126/28 S Block, Govind Nagar, Kanpur. From Nandlal Chauraha go 200 m south on Barra Bypass Road (towards Parag Dairy), "
+           "turn left at the Indian Oil petrol pump (Shani Dev Mandir is opposite) and go 400 m; the institute is on the left. "
+           "Govindpuri railway station is 1.2 km away by road and Baradevi metro station 1.6 km.")
+# The footer in index.html marks its map column with <!-- ss:footer-map -->. Generated pages get this Google map there;
+# pages that show route_map_figure() + google_map_card() themselves (homepage, contact) keep the quick links instead.
+FOOTER_MAP = '<div class="h-64 rounded-lg overflow-hidden shadow-lg">\n                <iframe title="Map: Subh Sneh Private ITI, Govind Nagar, Kanpur" src="https://maps.google.com/maps?q=Subhsneh+Pvt.+ITI,+Govind+Nagar,+Kanpur&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>\n            </div>'
+_FOOTER_SLOT = re.compile(r"(?s)<!-- ss:footer-map -->(.*?)<!-- /ss:footer-map -->")
+
+
+def footer_variants(footer):
+    """(footer with the Google map column, footer with the quick-links column)."""
+    return _FOOTER_SLOT.sub(lambda m: FOOTER_MAP, footer), _FOOTER_SLOT.sub(lambda m: m.group(1), footer)
+
+
 LANG_PAIRS = {"index.html": "hindi.html", "fitter.html": "fitter-hindi.html", "electrician.html": "electrician-hindi.html",
               "sewing.html": "sewing-hindi.html", "what-to-do-after-iti.html": "iti-ke-baad-kya-kare.html",
               "iti-apprenticeship-guide.html": "iti-apprenticeship-hindi.html", "iti-vs-polytechnic.html": "iti-ya-polytechnic.html",
@@ -143,7 +164,7 @@ def contact_bar(lang="en", form=None):
 <div class="fixed bottom-0 inset-x-0 z-40 lg:hidden grid grid-cols-3 text-sm shadow-[0_-6px_18px_rgba(0,0,0,0.15)]">
     <a href="tel:+918840315353" class="flex items-center justify-center gap-1.5 bg-blue-900 text-white font-bold py-4">{ic("phone", "w-5 h-5")}{L["call_short"]}</a>
     <a href="{wa_url(lang)}" target="_blank" rel="noopener" class="flex items-center justify-center gap-1.5 bg-green-700 text-white font-bold py-4">{wa_icon()}WhatsApp</a>
-    <a href="{form}" target="_blank" rel="noopener" class="flex items-center justify-center gap-1.5 bg-red-600 text-white font-bold py-4">{ic("form", "w-5 h-5")}{L["apply_short"]}</a>
+    <a href="{form}" class="flex items-center justify-center gap-1.5 bg-red-600 text-white font-bold py-4">{ic("form", "w-5 h-5")}{L["apply_short"]}</a>
 </div>
 <a href="{wa_url(lang)}" target="_blank" rel="noopener" class="hidden lg:flex fixed bottom-6 right-6 z-40 items-center gap-2 bg-green-700 hover:bg-green-600 text-white font-bold pl-4 pr-5 py-3 rounded-full shadow-2xl shadow-green-900/30 hover:-translate-y-0.5 transition">{wa_icon("w-6 h-6")}{L["wa"]}</a>"""
 
@@ -210,7 +231,7 @@ class Site:
         assert h.count(lo) == 1 and h.count(le) == 1
         h = h.replace(lo, '            <a href="/" class="flex items-center space-x-2 sm:space-x-3 min-w-0">\n                <img src="image/logo.webp"')
         self.header = h.replace(le, 'SCVT: 2728</span></p>\n                </div>\n            </a>')
-        self.footer = home[home.index('<footer class="bg-gray-900'):home.index("</footer>") + len("</footer>")]
+        self.footer, self.footer_nomap = footer_variants(home[home.index('<footer class="bg-gray-900'):home.index("</footer>") + len("</footer>")])
         self.style = re.search(r"(?s)<style>.*?</style>", home).group(0)
         self.logos = re.findall(r'<img[^>]*src="(image/CompanyLogo/[^"]+)"[^>]*alt="([^"]*)"', home)
 
@@ -370,8 +391,9 @@ def logos_strip(site, title="Companies where our trainees are placed", lang="en"
             f'<div class="marquee overflow-hidden"><ul class="marquee-track flex gap-5 py-2">{li}{dup}</ul></div></section>')
 
 
-def cta(title, text=None, lang="en"):
+def cta(title, text=None, lang="en", form=None):
     L = LABELS[lang]
+    form = form or FORM
     text = text or f"Visit us at {ADDRESS}, or call 8840315353, 7668045002 or 6388880489."
     return f"""
 <section class="container mx-auto px-4 py-16 md:py-24">
@@ -382,7 +404,7 @@ def cta(title, text=None, lang="en"):
             <div class="lg:col-span-2"><h2 class="text-3xl md:text-4xl font-extrabold mb-3">{title}</h2>
                 <p class="text-white text-lg flex items-start gap-2">{ic("pin", "w-6 h-6 flex-shrink-0")}<span>{text}</span></p></div>
             <div class="flex flex-col sm:flex-row lg:flex-col gap-3">
-                <a href="{FORM}" target="_blank" rel="noopener" class="btn-shine inline-flex items-center justify-center gap-2 bg-white text-red-700 font-extrabold px-6 py-3.5 rounded-xl shadow-lg hover:-translate-y-0.5 transition">{ic("form", "w-5 h-5")}{L["apply"]}</a>
+                <a href="{form}" class="btn-shine inline-flex items-center justify-center gap-2 bg-white text-red-700 font-extrabold px-6 py-3.5 rounded-xl shadow-lg hover:-translate-y-0.5 transition">{ic("form", "w-5 h-5")}{L["apply"]}</a>
                 <a href="tel:+918840315353" class="inline-flex items-center justify-center gap-2 bg-blue-950 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg hover:bg-blue-900 hover:-translate-y-0.5 transition">{ic("phone", "w-5 h-5")}{L["call"]}</a>
                 <a href="{MAPS}" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 border-2 border-white/70 text-white font-bold px-6 py-3 rounded-xl hover:bg-white/10 transition">{ic("map", "w-5 h-5")}{L["directions"]}</a>
             </div>
@@ -390,6 +412,50 @@ def cta(title, text=None, lang="en"):
     </div>
 </section>"""
 
+
+
+# ------------------------------------------------------------------ location: route map + Google map (contact page and homepage)
+def route_map_figure():
+    return f"""
+<figure id="route-map" class="reveal max-w-6xl mx-auto scroll-mt-24">
+    <a href="image/location-map.webp" target="_blank" rel="noopener" class="block rounded-2xl overflow-hidden shadow-xl bg-white ring-1 ring-gray-200 hover:ring-blue-300 transition">
+        <img src="image/location-map.webp" width="1800" height="1200" loading="lazy" decoding="async" class="w-full h-auto" alt="{MAP_ALT}"></a>
+    <figcaption class="flex flex-wrap items-center justify-center gap-3 mt-5">
+        <a href="downloads/subh-sneh-iti-location-map.jpg" download class="inline-flex items-center gap-2 bg-blue-800 hover:bg-blue-900 text-white font-bold px-5 py-3 rounded-xl shadow">{ic("download", "w-5 h-5")}Download map (for WhatsApp or print)</a>
+        <a href="image/location-map.webp" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-white text-blue-900 border-2 border-blue-200 hover:border-blue-400 font-bold px-5 py-2.5 rounded-xl">{ic("search", "w-5 h-5")}Open full size</a>
+    </figcaption>
+</figure>"""
+
+
+def google_map_card(title_tag="h3"):
+    def row(icon, top, sub):
+        return (f'<li class="flex gap-3"><span class="mt-0.5 w-10 h-10 flex-shrink-0 rounded-xl bg-white/10 ring-1 ring-white/15 flex items-center justify-center">{ic(icon, "w-5 h-5 text-yellow-300")}</span>'
+                f'<span><strong class="block text-white">{top}</strong><span class="block text-sm text-blue-200">{sub}</span></span></li>')
+    return f"""
+<div id="google-map" class="reveal grid lg:grid-cols-5 overflow-hidden rounded-3xl bg-white shadow-2xl ring-1 ring-gray-200 scroll-mt-24">
+    <div class="lg:col-span-3 relative h-80 md:h-[26rem] lg:h-auto lg:min-h-[30rem] bg-gray-100">
+        <iframe title="Google Map: Subh Sneh ITI, 126/28 S Block, Govind Nagar, Kanpur" src="{GMAP_EMBED}" class="absolute inset-0 w-full h-full" style="border:0" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <div class="lg:col-span-2 relative overflow-hidden bg-gradient-to-br from-blue-950 via-blue-900 to-blue-800 text-white p-6 md:p-8">
+        <div class="absolute inset-0 hero-pattern" aria-hidden="true"></div>
+        <div class="absolute -right-20 -bottom-20 w-64 h-64 rounded-full bg-red-500/25 blur-3xl" aria-hidden="true"></div>
+        <div class="relative">
+            <div class="flex items-center gap-3"><img src="image/logo.webp" alt="" width="56" height="56" loading="lazy" class="w-14 h-14 flex-shrink-0">
+                <div><{title_tag} class="text-xl md:text-2xl font-extrabold leading-tight">Subh Sneh Private ITI</{title_tag}><p class="text-yellow-300 text-sm font-semibold">On Google Maps &middot; Govind Nagar, Kanpur</p></div></div>
+            <ul class="mt-6 space-y-4">
+                {row("pin", "126/28 S Block, Govind Nagar, Kanpur 208006", "Near Nandlal Chauraha: turn left at the Indian Oil petrol pump")}
+                {row("clock", "Monday to Saturday", "10:00 AM to 5:30 PM")}
+                {row("train", "Govindpuri station 1.2 km", "Baradevi metro 1.6 km &middot; Kanpur Central 5 km")}
+            </ul>
+            <div class="grid grid-cols-2 gap-3 mt-7">
+                <a href="{DIRECTIONS}" target="_blank" rel="noopener" class="btn-shine col-span-2 inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-500 text-white font-extrabold px-5 py-3.5 rounded-xl shadow-lg shadow-red-900/30 transition">{ic("map", "w-5 h-5")}Get directions</a>
+                <a href="tel:+918840315353" class="inline-flex items-center justify-center gap-2 bg-white text-blue-900 hover:bg-blue-50 font-bold px-3 py-3 rounded-xl transition">{ic("phone", "w-5 h-5")}8840315353</a>
+                <a href="{wa_url()}" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-green-600 hover:bg-green-500 text-white font-bold px-3 py-3 rounded-xl transition">{wa_icon()}{WA_DISPLAY}</a>
+            </div>
+            <a href="{GREVIEWS}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-6 text-yellow-300 hover:text-white font-semibold transition">{ic("star", "w-5 h-5")}Read our Google reviews</a>
+        </div>
+    </div>
+</div>"""
 
 def related(items, title="Explore more"):
     """items: (href, title, subtitle, icon)"""
@@ -402,8 +468,9 @@ def related(items, title="Explore more"):
         </a>""" for h, t, s, i in items) + "</div></section>")
 
 
-def hero(word_crumb, crumbs, eb, h1, lead, img=None, badges=(), overlap=False, floats=(), lang="en"):
+def hero(word_crumb, crumbs, eb, h1, lead, img=None, badges=(), overlap=False, floats=(), lang="en", form=None):
     L = LABELS[lang]
+    form = form or FORM
     """crumbs: [(name, href)] excluding the current page; word_crumb: current page name."""
     crumb = " ".join(f'<a href="{h}" class="inline-block py-1 px-1 -mx-1 hover:text-white transition">{n}</a> <span class="mx-1">&rsaquo;</span>' if h else f'{n} <span class="mx-1">&rsaquo;</span>' for n, h in crumbs)
     bdg = "".join(f'<span class="inline-flex items-center gap-1.5 bg-white/10 border border-white/20 backdrop-blur px-3 py-1 rounded-full text-sm font-semibold">{b}</span>' for b in badges)
@@ -416,7 +483,7 @@ def hero(word_crumb, crumbs, eb, h1, lead, img=None, badges=(), overlap=False, f
             <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-5 hero-in hero-in-2">{h1}</h1>
             <p class="text-lg md:text-xl text-blue-100 leading-relaxed mb-8 max-w-xl hero-in hero-in-3">{lead}</p>
             <div class="flex flex-wrap gap-3 hero-in hero-in-4">
-                <a href="{FORM}" target="_blank" rel="noopener" class="btn-shine inline-flex items-center gap-2 bg-red-600 hover:bg-red-500 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-red-900/40 hover:-translate-y-0.5 transition">{ic("form", "w-5 h-5")}{L["apply"]}</a>
+                <a href="{form}" class="btn-shine inline-flex items-center gap-2 bg-red-600 hover:bg-red-500 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-red-900/40 hover:-translate-y-0.5 transition">{ic("form", "w-5 h-5")}{L["apply"]}</a>
                 <a href="tel:+918840315353" class="inline-flex items-center gap-2 bg-white text-blue-900 font-bold px-6 py-3.5 rounded-xl shadow-lg hover:bg-blue-50 hover:-translate-y-0.5 transition">{ic("phone", "w-5 h-5")}{L["call"]}</a>
             </div>
         </div>"""
@@ -510,7 +577,7 @@ document.getElementById('mobile-menu-btn').addEventListener('click', function ()
 </script>"""
 
 
-def page(site, rel, crumbs, body, title=None, desc=None, schema=(), gallery=False, lang="en", extra_head="", noindex=False, og_image=None):
+def page(site, rel, crumbs, body, title=None, desc=None, schema=(), gallery=False, lang="en", extra_head="", noindex=False, og_image=None, footer_map=True):
     L = LABELS[lang]
     """crumbs: [(name, url)] from Home to the current page (url None for the current one)."""
     t0, d0, ads = site.meta(rel)
@@ -561,7 +628,7 @@ def page(site, rel, crumbs, body, title=None, desc=None, schema=(), gallery=Fals
 <main>{body}
 </main>
 
-{site.footer}
+{site.footer if footer_map else site.footer_nomap}
 {LIGHTBOX if gallery else ""}{sticky}
 
 {BASE_JS}{GALLERY_JS if gallery else ""}

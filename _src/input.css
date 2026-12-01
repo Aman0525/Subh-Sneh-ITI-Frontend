@@ -72,3 +72,10 @@ html[lang="hi"] [class*="tracking-"] { letter-spacing: normal !important; }
 
 /* notices-phone: the homepage notice board shows the 3 newest notices on phones */
 @media (max-width: 639px) { #notices [data-target] > li:nth-child(n+4) { display: none; } }
+
+/* Admission enquiry + callback forms (all/forms.js): error states and a safety net for hidden panels */
+.ss-input[aria-invalid="true"] { border-color: #dc2626; background-color: #fef2f2; }
+.ss-input[aria-invalid="true"]:focus { border-color: #dc2626; --tw-ring-color: rgb(220 38 38 / .25); }
+fieldset[aria-invalid="true"] > legend { color: #b91c1c; }
+input[type="checkbox"][aria-invalid="true"] { outline: 2px solid #dc2626; outline-offset: 2px; }
+[data-ss-form] [hidden] { display: none !important; }

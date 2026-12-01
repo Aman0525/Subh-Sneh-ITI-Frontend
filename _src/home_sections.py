@@ -12,7 +12,7 @@ visitors without JavaScript and for Google.
 import csv, datetime, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from sitekit import FORM, ic, faq, faq_schema, eyebrow, wa_url, wa_icon, esc, ORG_SCHEMA, WEBSITE_SCHEMA  # noqa: E402
+from sitekit import FORM, ic, faq, faq_schema, eyebrow, wa_url, wa_icon, esc, ORG_SCHEMA, WEBSITE_SCHEMA, route_map_figure, google_map_card  # noqa: E402
 
 ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else ".")
 START, END = "<!-- home:start -->", "<!-- home:end -->"
@@ -217,7 +217,7 @@ def admission_banner_html():
                     <h2 class="text-3xl md:text-4xl font-extrabold leading-tight">June 2027 &ndash; <span class="text-gradient">28 Aug 2027</span></h2>
                     <p class="text-blue-100 mt-3">Admission for Fitter, Electrician and Sewing Technology, open to girls and boys. Office hours: Monday to Saturday, 10 AM to 5:30 PM.</p>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-6">
-                        <a href="{FORM}" target="_blank" rel="noopener" class="btn-shine inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-500 text-white font-bold px-5 py-3 rounded-xl shadow-lg">{ic("form", "w-5 h-5")}Apply online</a>
+                        <a href="{FORM}" class="btn-shine inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-500 text-white font-bold px-5 py-3 rounded-xl shadow-lg">{ic("form", "w-5 h-5")}Apply online</a>
                         <a href="{wa_url()}" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-green-700 hover:bg-green-600 text-white font-bold px-5 py-3 rounded-xl shadow-lg">{wa_icon()}WhatsApp</a>
                     </div>
                 </div>
@@ -356,7 +356,7 @@ def admission_html(form):
             <ol class="grid sm:grid-cols-2 gap-3 sm:gap-4 mt-6">{steps}
             </ol>
             <div class="flex flex-wrap gap-3 mt-6">
-                <a href="{FORM}" target="_blank" rel="noopener" class="btn-shine inline-flex items-center gap-2 bg-red-600 hover:bg-red-500 text-white font-bold px-5 py-3 rounded-xl shadow-lg">{ic("form", "w-5 h-5")}Apply online</a>
+                <a href="{FORM}" class="btn-shine inline-flex items-center gap-2 bg-red-600 hover:bg-red-500 text-white font-bold px-5 py-3 rounded-xl shadow-lg">{ic("form", "w-5 h-5")}Apply online</a>
                 <a href="downloads.html" class="inline-flex items-center gap-2 bg-white text-blue-900 border-2 border-blue-200 hover:border-blue-400 font-bold px-5 py-2.5 rounded-xl">{ic("download", "w-5 h-5")}Prospectus (PDF)</a>
             </div>
         </div>
@@ -597,6 +597,19 @@ def head_seo(doc):
 
 
 # ------------------------------------------------------------------ assemble
+# ------------------------------------------------------------------ 13. visit us: route map + Google map (same as the contact page)
+def location_html():
+    return f"""
+<section id="location" class="py-14 md:py-20 bg-gray-50 border-t border-gray-100">
+    <div class="container mx-auto px-4">
+        <div class="text-center max-w-2xl mx-auto mb-8 md:mb-10 reveal">{eyebrow("Visit us")}<h2 class="text-3xl md:text-4xl font-extrabold text-gray-900">How to reach Subh Sneh ITI</h2>
+            <p class="text-gray-600 mt-3 text-lg">126/28 S Block, Govind Nagar, near Nandlal Chauraha: 1.2 km from Govindpuri railway station and 1.6 km from Baradevi metro.</p></div>
+        {route_map_figure()}
+        <div class="mt-10 md:mt-14">{google_map_card()}</div>
+    </div>
+</section>"""
+
+
 def section_by_id(region, sid):
     i = region.index(f'<section id="{sid}"')
     j = region.index("</section>", i) + len("</section>")
@@ -620,7 +633,7 @@ def build(doc):
     assert len(logos) >= 10, "company logos not found"
     kept["leadership"] = kept["leadership"].replace(LEAD_OLD, LEAD_NEW)
     order = [recruiters_html(logos), glance_html(), trades_html(), facilities_html(), admission_banner_html(), admission_html(form),
-             stories_html(), "\n" + kept["leadership"], events_html(), notices_html(), quick_html(), faq_html()]
+             stories_html(), "\n" + kept["leadership"], events_html(), notices_html(), quick_html(), faq_html(), location_html()]
     doc = doc[:a] + "\n" + "\n".join(order) + "\n" + doc[b:]
     # page scripts (once, before </body>)
     s0, s1 = "<!-- ss:scripts -->", "<!-- /ss:scripts -->"

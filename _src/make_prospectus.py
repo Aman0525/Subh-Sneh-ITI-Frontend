@@ -123,7 +123,7 @@ def html():
   <h2><small>Contact</small>Visit us</h2>
   <div class="grid2">
     <div class="card"><b>Address</b><span>126/28 S Block, Govind Nagar, Kanpur, Uttar Pradesh 208006<br>Near Nandlal Chauraha</span></div>
-    <div class="card"><b>Phone</b><span>8840315353 (admissions, also WhatsApp)<br>7668045002 &middot; 6388880489</span></div>
+    <div class="card"><b>Phone</b><span>8840315353 (admissions)<br>7668045002 &middot; WhatsApp 6388880489</span></div>
     <div class="card"><b>Office hours</b><span>Monday to Saturday, 10:00 AM &ndash; 5:30 PM</span></div>
     <div class="card"><b>How to reach</b><span>About 1 km from Govindpuri railway station, 1.5 km from Baradevi metro and about 5 km from Kanpur Central.</span></div>
   </div>

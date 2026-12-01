@@ -89,9 +89,9 @@ def icon_panel(icon, facts):
         </div>"""
 
 
-def hero_panel(word, crumbs, eb, h1, lead, icon, facts, badges=(), overlap=False, lang="en"):
+def hero_panel(word, crumbs, eb, h1, lead, icon, facts, badges=(), overlap=False, lang="en", form=None):
     """Hero with the icon panel instead of a photo."""
-    h = hero(word, crumbs, eb, h1, lead, badges=badges, overlap=overlap, lang=lang)
+    h = hero(word, crumbs, eb, h1, lead, badges=badges, overlap=overlap, lang=lang, form=form)
     # turn the single-column hero into two columns and append the panel
     h = h.replace(" max-w-3xl\">", " grid lg:grid-cols-2 gap-12 items-center\">", 1)
     i = h.rindex("    </div>\n    <svg")
@@ -933,6 +933,7 @@ PAGES["contact.html"] = dict(
     title="Contact Subh Sneh ITI, Govind Nagar, Kanpur | Address &amp; Map",
     desc="Address, phone, office hours (Mon-Sat, 10 AM-5:30 PM), map and directions for Subh Sneh Private ITI, Govind Nagar, Kanpur 208006: 1 km from Govindpuri station, 1.5 km from Baradevi metro.",
     crumbs=[HOME, ("Contact", None)],
+    footer_map=False,  # this page shows the route map + Google map itself
     schema=[ORG] if ORG else [],
     body=lambda: hero("Contact", [HOME], "Private ITI in Govind Nagar, Kanpur",
                       'Contact <span class="text-gradient">Subh Sneh ITI</span>',
@@ -949,14 +950,17 @@ PAGES["contact.html"] = dict(
             <h2 class="font-extrabold text-xl text-gray-900 mb-1">Office hours</h2><p class="text-gray-700">Monday to Saturday<br><strong class="text-blue-900">10:00 AM &ndash; 5:30 PM</strong></p></div>
         <div class="reveal reveal-d3 bg-white rounded-2xl shadow-xl p-6 border-b-4 border-red-600"><span class="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-600 to-blue-900 text-white flex items-center justify-center mb-3">{ic("form")}</span>
             <h2 class="font-extrabold text-xl text-gray-900 mb-1">Email &amp; enquiry</h2><p class="text-gray-700"><a href="mailto:subhsnehiti@gmail.com" class="font-bold text-blue-900 hover:text-red-600 break-all">subhsnehiti@gmail.com</a></p>
-            <a href="{FORM}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-3 font-bold text-blue-800 hover:text-red-600">{ic("form", "w-5 h-5")}Online admission form</a></div>
+            <a href="{FORM}" class="inline-flex items-center gap-2 mt-3 font-bold text-blue-800 hover:text-red-600">{ic("form", "w-5 h-5")}Online admission form</a></div>
     </div>""")
     + section(heading("Directions", "How to reach us") + cards([
-        ("train", "By train", "Govindpuri railway station is within 1 km. Kanpur Central is about 5 km away."),
-        ("map", "By metro", "The nearest metro station is Baradevi, less than 1.5 km away."),
-        ("users", "By bus or auto", "Local buses and autos run on these routes."),
-        ("pin", "Landmark", "Near Nandlal Chauraha, 126/28 S Block, Govind Nagar.")], cols="sm:grid-cols-2 lg:grid-cols-4"), bg="white")
-    + section(heading("Map", "Find us on the map") + '<div class="reveal rounded-2xl overflow-hidden shadow-xl bg-white"><iframe title="Map: Subh Sneh Private ITI, Govind Nagar, Kanpur" src="https://maps.google.com/maps?q=Subhsneh+Pvt.+ITI,+Govind+Nagar,+Kanpur&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" class="w-full h-80 md:h-[28rem] border-0" loading="lazy" allowfullscreen></iframe></div>')
+        ("train", "By train", "Govindpuri railway station is about 1 km away, a 15-minute walk. Kanpur Central is about 5 km away."),
+        ("map", "By metro", "The nearest metro station is Baradevi, about 1.5 km away: a 20-minute walk or a short e-rickshaw ride."),
+        ("users", "By bus or auto", "Ask for Nandlal Chauraha, Govind Nagar. Local buses and autos run on these routes."),
+        ("pin", "Last turn", "From Nandlal Chauraha go 200 m south on Barra Bypass Road (towards Parag Dairy) and turn left at the Indian Oil petrol pump (Shani Dev Mandir is opposite). We are 400 m ahead on the left.")],
+        cols="sm:grid-cols-2 lg:grid-cols-4"), bg="white")
+    + section(heading("Route map", "Map: how to reach Subh Sneh ITI", sub="Routes from Nandlal Chauraha, Govindpuri railway station and Baradevi metro station, measured along the streets.")
+              + route_map_figure())
+    + section(heading("Google Maps", "Find us on Google Maps", sub="Tap Get directions to start navigation from where you are.") + google_map_card(), bg="white")
     + cta("We would love to show you around")
     + rel("about", "adm", "reviews", "fitter", "elec", "hindi"),
 )
@@ -978,7 +982,7 @@ PAGES["copa.html"] = dict(
                             'ITI <span class="text-gradient">COPA</span> Course in Kanpur',
                             "COPA (Computer Operator and Programming Assistant) is a 1-year NCVT computer trade. It is currently offered through our partner ITI, and Subh Sneh ITI&rsquo;s own COPA seats are coming soon.",
                             "desktop", ["1-year NCVT computer trade", "For class 10 pass students", "Now through a partner ITI; own seats coming soon"], overlap=True,
-                            badges=[ic("badge", "w-4 h-4 text-yellow-300") + "NCVT", ic("users", "w-4 h-4 text-yellow-300") + "Open to girls &amp; boys"])
+                            badges=[ic("badge", "w-4 h-4 text-yellow-300") + "NCVT", ic("users", "w-4 h-4 text-yellow-300") + "Open to girls &amp; boys"], form=FORM + "?trade=copa")
     + overlap(fact_cards([("clock", "Duration", "1 year"), ("badge", "Recognition", "NCVT"), ("cap", "Eligibility", "Class 10 pass"), ("users", "Seats", "Own seats coming soon")]))
     + section(img_text("image/PPTImg/p06_copa.webp", "COPA trade at Subh Sneh ITI: 1-year course and job opportunities after COPA",
         eyebrow("About the trade") + '<h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-6">What is ITI COPA?</h2>'
@@ -987,7 +991,7 @@ PAGES["copa.html"] = dict(
                   "Eligibility: class 10 pass. Call 8840315353 for admission details."]), 1440, 810))
     + section(heading("Careers", "Jobs after ITI COPA") + chips(["Computer operator", "Data entry operator", "Computer instructor", "Self-employment"], "briefcase"), bg="white")
     + section(heading("Questions", "COPA FAQ") + faq(COPA_FAQ), narrow=True)
-    + cta("Ask us about COPA admission")
+    + cta("Ask us about COPA admission", form=FORM + "?trade=copa")
     + rel("lab", "fitter", "elec", "sew", "adm", "place"),
 )
 
@@ -1076,7 +1080,7 @@ if __name__ == "__main__":
     for rel_path, cfg in PAGES.items():
         t_o, d_o = META_OVERRIDE.get(rel_path, (None, None))
         html_doc = page(site, rel_path, cfg["crumbs"], cfg["body"](), title=t_o or cfg.get("title"), desc=d_o or cfg.get("desc"), schema=cfg.get("schema", ()),
-                        lang=cfg.get("lang", "en"), extra_head=cfg.get("extra_head", ""))
+                        lang=cfg.get("lang", "en"), extra_head=cfg.get("extra_head", ""), footer_map=cfg.get("footer_map", True))
         open(os.path.join(ROOT, rel_path), "w", encoding="utf-8").write(html_doc)
         print(f"built {rel_path} ({len(html_doc) // 1024} KB)")
     for entry in GALLERIES:
