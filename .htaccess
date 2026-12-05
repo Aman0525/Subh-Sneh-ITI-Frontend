@@ -2,7 +2,8 @@
 # Added 2026-11-27 (SEO + safety). Keep this block at the top.
 # ------------------------------------------------------------------
 AddDefaultCharset UTF-8
-AddType "text/markdown; charset=utf-8" .md
+# Markdown copies (see 2b). LiteSpeed adds "; charset=UTF-8" from AddDefaultCharset, so no charset here.
+AddType text/markdown .md
 
 # Friendly "page not found" page (still sends the 404 status, so search engines drop dead links)
 ErrorDocument 404 /404.html
@@ -47,12 +48,11 @@ Header set X-Robots-Tag "noindex"
 </FilesMatch>
 </IfModule>
 
-# 4d) Markdown copies: UTF-8 text, never indexed or cached on their own; pages vary by Accept
+# 4d) Markdown copies are never indexed or cached; the HTML pages vary by Accept (see 2b)
 <IfModule mod_headers.c>
 <FilesMatch "\.md$">
 Header set X-Robots-Tag "noindex"
 Header set Cache-Control "no-store"
-Header append Vary "Accept"
 </FilesMatch>
 <FilesMatch "\.html$">
 Header append Vary "Accept"
