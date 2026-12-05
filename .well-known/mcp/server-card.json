@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "com.subhsnehiti/institute",
+  "version": "1.0.0",
+  "title": "Subh Sneh Private ITI, Kanpur",
+  "description": "Facts about Subh Sneh Private ITI, Kanpur: trades, admission, FAQs, notices and contact.",
+  "websiteUrl": "https://subhsnehiti.com/",
+  "icons": [
+    {
+      "src": "https://subhsnehiti.com/image/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://subhsnehiti.com/mcp",
+      "supportedProtocolVersions": [
+        "2026-07-28",
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26"
+      ]
+    }
+  ],
+  "protocolVersion": "2025-11-25",
+  "serverInfo": {
+    "name": "com.subhsnehiti/institute",
+    "title": "Subh Sneh Private ITI, Kanpur",
+    "version": "1.0.0"
+  },
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "/mcp"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  }
+}

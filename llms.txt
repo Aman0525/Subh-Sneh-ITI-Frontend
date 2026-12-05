@@ -51,6 +51,11 @@ Key facts:
 - [आईटीआई के बाद क्या करें?](https://subhsnehiti.com/iti-ke-baad-kya-kare.html)
 - [आईटीआई के बाद सरकारी नौकरी](https://subhsnehiti.com/iti-ke-baad-sarkari-naukri.html)
 
+## For AI agents
+
+- [MCP server](https://subhsnehiti.com/mcp): a read-only MCP endpoint (Streamable HTTP) with tools for institute facts, trades and seats, admission, the questions and answers on this site (English and Hindi) and the notice board. Server card: https://subhsnehiti.com/mcp/server-card
+- Every page is also available as Markdown: request it with "Accept: text/markdown", or add .md to the page address (for example https://subhsnehiti.com/fitter.html.md).
+
 ## Optional
 
 - [Sitemap](https://subhsnehiti.com/sitemap.xml)

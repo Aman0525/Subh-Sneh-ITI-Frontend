@@ -31,6 +31,11 @@ RewriteCond %{HTTP:Accept} text/markdown [NC]
 RewriteCond %{REQUEST_FILENAME}.md -f
 RewriteRule ^(.+\.html)$ $1.md [L]
 
+# 2c) Read-only MCP server for AI agents (mcp.php, see _src/BUILD.md): https://subhsnehiti.com/mcp
+#     Its Server Card is also served at /mcp/server-card, the location MCP recommends.
+RewriteRule ^mcp$ mcp.php [L]
+RewriteRule ^mcp/server-card$ mcp.php [L]
+
 # 3) Pages removed from the site: tell search engines they are gone (410)
 RewriteRule ^(readme\.html|default\.php|workInProgress\.html|Vehicle_Number_Plate_Details\.html\.html|training-certificate_Shruti_Sachan\.pdf)$ - [G,NC,L]
 
@@ -58,6 +63,19 @@ Header set Cache-Control "no-store"
 Header append Vary "Accept"
 </FilesMatch>
 </IfModule>
+
+# 4e) MCP discovery files (made by _src/make_mcp.py): readable from any website, cached for an hour
+<IfModule mod_headers.c>
+<FilesMatch "^(server-card|ai-catalog)\.json$">
+Header set Access-Control-Allow-Origin "*"
+Header set Access-Control-Allow-Methods "GET"
+Header set Access-Control-Allow-Headers "Content-Type"
+Header set Cache-Control "public, max-age=3600"
+</FilesMatch>
+</IfModule>
+<Files "ai-catalog.json">
+ForceType application/ai-catalog+json
+</Files>
 
 # 5) /index.html is the same page as /
 RewriteCond %{THE_REQUEST} \s/index\.html[\s?] [NC]

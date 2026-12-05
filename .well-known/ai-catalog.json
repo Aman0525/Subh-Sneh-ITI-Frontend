@@ -1,0 +1,11 @@
+{
+  "specVersion": "0.9",
+  "entries": [
+    {
+      "identifier": "urn:air:subhsnehiti.com:institute:mcp",
+      "displayName": "Subh Sneh Private ITI, Kanpur",
+      "type": "application/mcp-server-card+json",
+      "url": "https://subhsnehiti.com/mcp/server-card"
+    }
+  ]
+}

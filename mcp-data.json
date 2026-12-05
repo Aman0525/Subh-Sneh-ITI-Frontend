@@ -1,0 +1,982 @@
+{
+ "generated": "2026-12-05",
+ "summary": "Subh Sneh Private ITI (SUBH SNEH I.T.I.) is a private Industrial Training Institute in Govind Nagar, Kanpur, Uttar Pradesh, India, running since 2012. It offers the NCVT-approved Fitter and Electrician trades (2 years, for class 10 pass students) and Sewing Technology (1 year, for class 8 pass students), with COPA (1 year) through a partner ITI. All trades are open to girls and boys. NCVT MIS ITI code: PU09002115. UP SCVT ITI code: 2728.",
+ "identifiers": [
+  {
+   "name": "NCVT MIS ITI code",
+   "value": "PU09002115"
+  },
+  {
+   "name": "UP SCVT ITI code",
+   "value": "2728"
+  }
+ ],
+ "facts": [
+  "Address: 126/28 S Block, Govind Nagar, Kanpur, Uttar Pradesh 208006, near Nandlal Chauraha. About 1 km from Govindpuri railway station, 1.5 km from Baradevi metro station and 5 km from Kanpur Central.",
+  "Phone: +91 8840315353 (also +91 7668045002 and +91 6388880489). WhatsApp: +91 6388880489. Email: subhsnehiti@gmail.com",
+  "Office hours: Monday to Saturday, 10:00 AM to 5:30 PM.",
+  "Recognition: yes, NCVT approved. The Fitter and Electrician trades are approved by NCVT (DGT, Government of India); NCVT MIS ITI code PU09002115. UP SCVT ITI code 2728.",
+  "Seats for the 2026-27 session: Fitter 60, Electrician 40, Sewing Technology 40. COPA: the institute's own seats are coming soon.",
+  "Admission 2027-28: June 2027 to 28 August 2027, online through the UP SCVT portal (ITI code 2728) or through management seats at the institute.",
+  "Fees are set each year by NCVT/DGT and the government; call for the current fee. The UP Government scholarship reimburses approximately the whole tuition fee for eligible students.",
+  "Placement: a placement cell, campus interviews and job fairs (more than 25 companies at Rojgar Mela 2025 and more than 20 at the Mega Job Fair 2026). Companies where trainees have been placed include Tata Motors, Maruti Suzuki, Hero MotoCorp, L&T, Bajaj, Honda, TVS and Yazaki.",
+  "Principal: Sneh Sachan.",
+  "Facilities: Fitter workshop, electrical lab, sewing lab, computer lab with free Wi-Fi, free library, free yoga classes, health check-up camps.",
+  "Not to be confused with NSTI Kanpur (National Skill Training Institute), a separate central government institute near CTI Chauraha in Govind Nagar."
+ ],
+ "links": [
+  {
+   "title": "Home",
+   "url": "https://subhsnehiti.com/",
+   "note": "overview, notice board, trades, facilities and admission"
+  },
+  {
+   "title": "About Subh Sneh ITI: key facts",
+   "url": "https://subhsnehiti.com/about.html",
+   "note": ""
+  },
+  {
+   "title": "ITI Fitter course",
+   "url": "https://subhsnehiti.com/fitter.html",
+   "note": "2-year NCVT trade, class 10 pass, 60 seats"
+  },
+  {
+   "title": "ITI Electrician course",
+   "url": "https://subhsnehiti.com/electrician.html",
+   "note": "2-year NCVT trade, class 10 pass, 40 seats"
+  },
+  {
+   "title": "Sewing Technology course",
+   "url": "https://subhsnehiti.com/sewing.html",
+   "note": "1-year trade, class 8 pass, 40 seats"
+  },
+  {
+   "title": "COPA (computer trade)",
+   "url": "https://subhsnehiti.com/copa.html",
+   "note": "1 year, through a partner ITI"
+  },
+  {
+   "title": "Admission and fees 2027-28",
+   "url": "https://subhsnehiti.com/fee.html",
+   "note": ""
+  },
+  {
+   "title": "Admission enquiry form",
+   "url": "https://subhsnehiti.com/admission-enquiry.html",
+   "note": "a 2-minute form; the admission team calls back within one working day"
+  },
+  {
+   "title": "Campus placement",
+   "url": "https://subhsnehiti.com/ins_placement.html",
+   "note": ""
+  },
+  {
+   "title": "UP Government scholarship",
+   "url": "https://subhsnehiti.com/gov_scholarship.html",
+   "note": ""
+  },
+  {
+   "title": "Contact and location",
+   "url": "https://subhsnehiti.com/contact.html",
+   "note": ""
+  },
+  {
+   "title": "Reviews",
+   "url": "https://subhsnehiti.com/reviews.html",
+   "note": ""
+  },
+  {
+   "title": "Prospectus 2027-28 (PDF)",
+   "url": "https://subhsnehiti.com/downloads/subh-sneh-iti-prospectus-2027-28.pdf",
+   "note": ""
+  }
+ ],
+ "session": "2026-27",
+ "trades": [
+  {
+   "name": "ITI Fitter Course",
+   "duration": "2 years",
+   "eligibility": "Class 10 pass with Science",
+   "seats": "60",
+   "certificate": "National Trade Certificate (NCVT)",
+   "description": "A 2-year mechanical trade approved by the NCVT, for students who have passed class 10. Learn the theory and the hands-on workshop skills behind pipe fitting, machine fitting and structural fitting.",
+   "url": "https://subhsnehiti.com/fitter.html"
+  },
+  {
+   "name": "ITI Electrician Course",
+   "duration": "2 years",
+   "eligibility": "Class 10 pass with Science",
+   "seats": "40",
+   "certificate": "National Trade Certificate (NCVT)",
+   "description": "A 2-year trade approved by the NCVT, for students who have passed class 10. Get practical and theoretical training in electrical work, from safety and wiring to electrical machines.",
+   "url": "https://subhsnehiti.com/electrician.html"
+  },
+  {
+   "name": "ITI Sewing Technology Course",
+   "duration": "1 year",
+   "eligibility": "Class 8 pass",
+   "seats": "40",
+   "certificate": "ITI trade certificate",
+   "description": "A 1-year vocational trade in cutting, sewing and stitching garments, open to students who have passed class 8. Learn to measure, cut, sew and run sewing machines to make different types of garments.",
+   "url": "https://subhsnehiti.com/sewing.html"
+  },
+  {
+   "name": "COPA (Computer Operator and Programming Assistant)",
+   "seats": "Coming soon",
+   "description": "ITI COPA in Kanpur: a 1-year NCVT computer trade for class 10 pass students, now through Subh Sneh ITI's partner ITI, with our own seats coming soon.",
+   "url": "https://subhsnehiti.com/copa.html"
+  }
+ ],
+ "admission": {
+  "page": "https://subhsnehiti.com/fee.html",
+  "summary": "ITI admission 2027-28 in Kanpur runs from June to 28 Aug 2027: eligibility, seats, documents, online SCVT admission (ITI code 2728) and management seats.",
+  "faqs": [
+   {
+    "q": "When is ITI admission 2027 at Subh Sneh ITI?",
+    "a": "Admissions for the 2027-28 session run from June 2027 to 28 August 2027. Visit us Monday to Saturday, 10:00 AM to 5:30 PM, or call 8840315353."
+   },
+   {
+    "q": "How many seats are there in each trade?",
+    "a": "For 2026-27: Fitter 60 seats, Electrician 40 and Sewing Technology 40. COPA is offered through a partner ITI; our own COPA seats are coming soon."
+   },
+   {
+    "q": "Can girls take admission at Subh Sneh ITI?",
+    "a": "Yes. All trades, Fitter, Electrician, Sewing Technology and COPA, are open to girls and boys."
+   },
+   {
+    "q": "Who can apply for ITI at Subh Sneh ITI?",
+    "a": "For Fitter and Electrician you need to have passed class 10 with Science. For Sewing Technology you need to have passed class 8. For COPA (offered through a partner ITI) you need to have passed class 10."
+   },
+   {
+    "q": "Is there an age limit?",
+    "a": "The maximum age is about 35 years."
+   },
+   {
+    "q": "Which documents do I need?",
+    "a": "Aadhaar card, your class 10 marksheet (class 8 for Sewing Technology) and 4 passport-size photos."
+   },
+   {
+    "q": "How do I apply online?",
+    "a": "Register on the UP SCVT portal, choose Subh Sneh ITI (ITI code 2728) and your trade. Seats are allotted on merit, based on your class 10 score. After allotment, bring your documents to the institute for verification."
+   },
+   {
+    "q": "What is the fee at Subh Sneh ITI?",
+    "a": "The tuition fee is decided by NCVT/DGT and the government every year. Call 8840315353 or 7668045002 for this session's fee. With the UP Government scholarship, approximately the whole tuition fee is reimbursed as per government rules."
+   },
+   {
+    "q": "Can I get a scholarship?",
+    "a": "Yes. The UP Government scholarship is open to students of all categories, with registration from around 1 July. The institute also has its own scholarship for students in need."
+   }
+  ],
+  "links": [
+   {
+    "title": "Admission enquiry form (the admission team calls back within one working day)",
+    "url": "https://subhsnehiti.com/admission-enquiry.html"
+   },
+   {
+    "title": "Admission and fees page",
+    "url": "https://subhsnehiti.com/fee.html"
+   },
+   {
+    "title": "Prospectus 2027-28 (PDF)",
+    "url": "https://subhsnehiti.com/downloads/subh-sneh-iti-prospectus-2027-28.pdf"
+   },
+   {
+    "title": "UP SCVT online admission portal (choose ITI code 2728)",
+    "url": "https://www.scvtup.in/"
+   },
+   {
+    "title": "UP Government scholarship",
+    "url": "https://subhsnehiti.com/gov_scholarship.html"
+   }
+  ]
+ },
+ "faqs": [
+  {
+   "q": "Which trades does Subh Sneh ITI offer?",
+   "a": "Fitter (2 years, 60 seats) and Electrician (2 years, 40 seats) for class 10 pass students, and Sewing Technology (1 year, 40 seats) for class 8 pass students. COPA (1 year) is offered through a partner ITI, and the institute's own COPA seats are coming soon. All trades are open to girls and boys.",
+   "url": "https://subhsnehiti.com/about.html",
+   "lang": "en"
+  },
+  {
+   "q": "Is Subh Sneh ITI NCVT approved?",
+   "a": "Yes. The Fitter and Electrician trades at Subh Sneh Private ITI are approved by NCVT (National Council for Vocational Training, DGT, Government of India), and the institute's NCVT MIS ITI code is PU09002115. Trainees in these trades take the All India Trade Test and receive the National Trade Certificate (NTC). Quote the code PU09002115 when you check the institute on the official DGT/NCVT portals.",
+   "url": "https://subhsnehiti.com/about.html",
+   "lang": "en"
+  },
+  {
+   "q": "When does admission for 2027-28 start?",
+   "a": "Admission for the 2027-28 session runs from June 2027 to 28 August 2027. The office is open Monday to Saturday, 10:00 AM to 5:30 PM.",
+   "url": "https://subhsnehiti.com/",
+   "lang": "en"
+  },
+  {
+   "q": "What is the eligibility for ITI admission?",
+   "a": "Fitter and Electrician: class 10 pass with Science. Sewing Technology: class 8 pass. COPA: class 10 pass.",
+   "url": "https://subhsnehiti.com/",
+   "lang": "en"
+  },
+  {
+   "q": "What is the fee, and is there a scholarship?",
+   "a": "The tuition fee is set each year by NCVT/DGT and the government; call 8840315353 for this session's fee. The UP Government scholarship reimburses approximately the whole tuition fee for eligible students, as per government rules.",
+   "url": "https://subhsnehiti.com/",
+   "lang": "en"
+  },
+  {
+   "q": "Can girls take admission?",
+   "a": "Yes. All trades at Subh Sneh ITI, including Fitter and Electrician, are open to girls and boys.",
+   "url": "https://subhsnehiti.com/",
+   "lang": "en"
+  },
+  {
+   "q": "Does Subh Sneh ITI help with placement?",
+   "a": "Yes. Our placement cell organises campus interviews and job fairs (25+ companies at Rojgar Mela 2025 and 20+ at the Mega Job Fair 2026) and helps trainees with apprenticeships. See campus placement.",
+   "url": "https://subhsnehiti.com/",
+   "lang": "en"
+  },
+  {
+   "q": "Is a private ITI certificate valid for government jobs?",
+   "a": "Yes. The certificate is issued by the council (NCVT or SCVT), not by the institute, so it is the same as a government ITI certificate for the same trade.",
+   "url": "https://subhsnehiti.com/",
+   "lang": "en"
+  },
+  {
+   "q": "Which documents do I need for admission?",
+   "a": "Aadhaar card, class 10 marksheet (class 8 for Sewing Technology) and 4 passport-size photos. See the full documents checklist.",
+   "url": "https://subhsnehiti.com/",
+   "lang": "en"
+  },
+  {
+   "q": "Where is Subh Sneh ITI?",
+   "a": "126/28 S Block, Govind Nagar, Kanpur, Uttar Pradesh 208006, near Nandlal Chauraha. It is about 1 km from Govindpuri railway station, 1.5 km from Baradevi metro station and 5 km from Kanpur Central.",
+   "url": "https://subhsnehiti.com/about.html",
+   "lang": "en"
+  },
+  {
+   "q": "Is Subh Sneh ITI a government or a private ITI?",
+   "a": "Subh Sneh ITI is a private ITI (Subh Sneh Private ITI) in Govind Nagar, Kanpur. Its certificates are issued by the council (NCVT or SCVT), not by the institute, so they are treated the same as government ITI certificates for the same trade.",
+   "url": "https://subhsnehiti.com/about.html",
+   "lang": "en"
+  },
+  {
+   "q": "Is Subh Sneh ITI recognised?",
+   "a": "Yes. The Fitter and Electrician trades are NCVT-approved (NCVT MIS ITI code PU09002115), and the institute's UP SCVT ITI code is 2728, which you choose during online admission on the UP SCVT portal.",
+   "url": "https://subhsnehiti.com/about.html",
+   "lang": "en"
+  },
+  {
+   "q": "When was Subh Sneh ITI established?",
+   "a": "Subh Sneh ITI has been running in Govind Nagar, Kanpur since 2012.",
+   "url": "https://subhsnehiti.com/about.html",
+   "lang": "en"
+  },
+  {
+   "q": "Who is the principal of Subh Sneh ITI?",
+   "a": "Sneh Sachan is the principal of Subh Sneh Private ITI.",
+   "url": "https://subhsnehiti.com/about.html",
+   "lang": "en"
+  },
+  {
+   "q": "Is Subh Sneh ITI the same as NSTI Kanpur in Govind Nagar?",
+   "a": "No. Subh Sneh Private ITI is a private ITI at 126/28 S Block, near Nandlal Chauraha. NSTI Kanpur (National Skill Training Institute) is a separate central government institute near CTI Chauraha.",
+   "url": "https://subhsnehiti.com/about.html",
+   "lang": "en"
+  },
+  {
+   "q": "How can I contact Subh Sneh ITI?",
+   "a": "Call 8840315353 (also 7668045002 and 6388880489) or WhatsApp 6388880489, email subhsnehiti@gmail.com, or visit the office from Monday to Saturday, 10:00 AM to 5:30 PM.",
+   "url": "https://subhsnehiti.com/about.html",
+   "lang": "en"
+  },
+  {
+   "q": "Is this the final admission?",
+   "a": "No. This form is an enquiry. After you send it, our admission team calls you, answers your questions and helps you take admission online on the UP SCVT portal (ITI code 2728) or for a management seat at the institute.",
+   "url": "https://subhsnehiti.com/admission-enquiry.html",
+   "lang": "en"
+  },
+  {
+   "q": "Do I have to pay anything to fill this form?",
+   "a": "No. Filling the enquiry form is free.",
+   "url": "https://subhsnehiti.com/admission-enquiry.html",
+   "lang": "en"
+  },
+  {
+   "q": "When will the institute call me?",
+   "a": "Within one working day, Monday to Saturday between 10 AM and 5:30 PM. You can also call 8840315353 or send a WhatsApp message to 6388880489.",
+   "url": "https://subhsnehiti.com/admission-enquiry.html",
+   "lang": "en"
+  },
+  {
+   "q": "Can I fill the form in Hindi?",
+   "a": "Yes. You can type your name and address in Hindi or English. हाँ, आप नाम और पता हिंदी में भी लिख सकते हैं।",
+   "url": "https://subhsnehiti.com/admission-enquiry.html",
+   "lang": "en"
+  },
+  {
+   "q": "Which is the best private ITI in Kanpur?",
+   "a": "It depends on the trade you want, the placement record, the fees and the recognition of the institute. Check NCVT/SCVT recognition, visit the workshop, ask for the year-wise placement list and read reviews before you decide. Subh Sneh Private ITI in Govind Nagar offers NCVT-approved Fitter and Electrician and Sewing Technology (COPA through a partner ITI), open to girls and boys, with a placement cell and scholarship support.",
+   "url": "https://subhsnehiti.com/best-private-iti-kanpur.html",
+   "lang": "en"
+  },
+  {
+   "q": "Is a certificate from a private ITI valid for government jobs?",
+   "a": "Yes. The certificate is issued by the council (NCVT or SCVT), not by the institute, so a certificate from a recognised private ITI is treated the same as one from a government ITI for the same trade.",
+   "url": "https://subhsnehiti.com/best-private-iti-kanpur.html",
+   "lang": "en"
+  },
+  {
+   "q": "How do I check whether an ITI is recognised?",
+   "a": "Ask the institute for its NCVT/SCVT affiliation and ITI code, and check it on the official DGT (dgt.gov.in) or UP SCVT (scvtup.in) websites. Subh Sneh ITI's NCVT MIS code is PU09002115 and its UP SCVT code is 2728.",
+   "url": "https://subhsnehiti.com/best-private-iti-kanpur.html",
+   "lang": "en"
+  },
+  {
+   "q": "What is the fee at a private ITI in Kanpur?",
+   "a": "Fees differ by institute and trade. At Subh Sneh ITI the tuition fee is decided by NCVT/DGT and the government each year; call 8840315353 for this session's fee. The UP Government scholarship reimburses approximately the whole tuition fee for eligible students.",
+   "url": "https://subhsnehiti.com/best-private-iti-kanpur.html",
+   "lang": "en"
+  },
+  {
+   "q": "Private or government ITI: which is better?",
+   "a": "Both give the same council certificate for the same trade. Government ITIs usually cost less but have limited seats; private ITIs offer more seats, including management seats. See our government vs private ITI guide.",
+   "url": "https://subhsnehiti.com/best-private-iti-kanpur.html",
+   "lang": "en"
+  },
+  {
+   "q": "Is COPA available at Subh Sneh ITI?",
+   "a": "COPA is currently offered through our partner ITI, and Subh Sneh ITI's own COPA seats are coming soon. Call 8840315353 for admission details.",
+   "url": "https://subhsnehiti.com/copa.html",
+   "lang": "en"
+  },
+  {
+   "q": "Who can apply for COPA?",
+   "a": "Students who have passed class 10 can apply for COPA.",
+   "url": "https://subhsnehiti.com/copa.html",
+   "lang": "en"
+  },
+  {
+   "q": "How long is the ITI COPA course?",
+   "a": "COPA (Computer Operator and Programming Assistant) is a 1-year NCVT computer trade.",
+   "url": "https://subhsnehiti.com/copa.html",
+   "lang": "en"
+  },
+  {
+   "q": "What jobs can I get after COPA?",
+   "a": "Computer operator, data entry operator and computer instructor jobs, or self-employment.",
+   "url": "https://subhsnehiti.com/copa.html",
+   "lang": "en"
+  },
+  {
+   "q": "Can girls do COPA?",
+   "a": "Yes. All trades at Subh Sneh ITI, including COPA, are open to girls and boys.",
+   "url": "https://subhsnehiti.com/copa.html",
+   "lang": "en"
+  },
+  {
+   "q": "कानपुर में इलेक्ट्रीशियन के लिए सबसे अच्छा आईटीआई कौन सा है?",
+   "a": "NCVT मान्यता प्राप्त ऐसा आईटीआई चुनें जिसमें सही इलेक्ट्रिकल लैब, अनुभवी इंस्ट्रक्टर और जाँचने योग्य प्लेसमेंट रिकॉर्ड हो। शुभ स्नेह प्राइवेट आईटीआई, गोविंद नगर में NCVT मान्यता प्राप्त 2 साल का इलेक्ट्रीशियन ट्रेड, सुरक्षा ट्रेनिंग से शुरुआत, प्लेसमेंट सेल और छात्रवृत्ति सहायता उपलब्ध है। फैसला करने से पहले कैंपस देखें और तुलना करें।",
+   "url": "https://subhsnehiti.com/electrician-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "आईटीआई इलेक्ट्रीशियन कोर्स कितने साल का है?",
+   "a": "2 साल। कोर्स बुनियादी सुरक्षा से शुरू होकर बिजली, वायरिंग सिस्टम, चुंबकत्व, इलेक्ट्रिकल मशीनों और ट्रांसमिशन व डिस्ट्रीब्यूशन तक जाता है।",
+   "url": "https://subhsnehiti.com/electrician-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "आईटीआई इलेक्ट्रीशियन के लिए कौन आवेदन कर सकता है?",
+   "a": "किसी भी मान्यता प्राप्त बोर्ड (यूपी बोर्ड या सीबीएसई) से 10वीं पास छात्र, जिनके पास 10वीं में विज्ञान विषय रहा हो। एडमिशन आमतौर पर 10वीं के अंकों पर होता है।",
+   "url": "https://subhsnehiti.com/electrician-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "आईटीआई इलेक्ट्रीशियन के बाद कौन सी नौकरी मिलती है?",
+   "a": "इलेक्ट्रीशियन, वायरमैन, इलेक्ट्रिकल मशीन ऑपरेटर, टेक्नीशियन, और अनुभव के बाद सुपरवाइज़र। आईटीआई इंस्ट्रक्टर बनने के लिए क्राफ्ट इंस्ट्रक्टर ट्रेनिंग स्कीम (CITS) भी कर सकते हैं। सरकारी नियोक्ताओं में भारतीय रेलवे, बिजली विभाग, इंडियन ऑयल, SAIL, GAIL, BHEL और BEL शामिल हैं।",
+   "url": "https://subhsnehiti.com/electrician-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "आईटीआई इलेक्ट्रीशियन के बाद सैलरी कितनी मिलती है?",
+   "a": "शुरुआत में आमतौर पर Rs 14,000-20,000 प्रति माह। अप्रेंटिसशिप में Rs 12,000-18,000 प्रति माह स्टाइपेंड, और सरकारी विभागों व बड़ी कंपनियों में आमतौर पर Rs 18,000-28,000 प्रति माह से शुरुआत।",
+   "url": "https://subhsnehiti.com/electrician-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "क्या लड़कियाँ इस ट्रेड में एडमिशन ले सकती हैं?",
+   "a": "हाँ। शुभ स्नेह आईटीआई के सभी ट्रेड लड़कियों और लड़कों दोनों के लिए खुले हैं।",
+   "url": "https://subhsnehiti.com/electrician-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "शुभ स्नेह आईटीआई में एडमिशन कैसे लें?",
+   "a": "ऑनलाइन: UP SCVT पोर्टल पर रजिस्ट्रेशन करें, Subh Sneh ITI (आईटीआई कोड 2728) और अपना ट्रेड चुनें; 10वीं के अंकों के आधार पर मेरिट से सीट मिलती है। ऑफलाइन: मैनेजमेंट सीट के लिए दस्तावेज़ लेकर संस्थान आएँ और एडमिशन फॉर्म भरें।",
+   "url": "https://subhsnehiti.com/hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "Which is the best ITI for Electrician in Kanpur?",
+   "a": "Choose an NCVT-recognised ITI with proper electrical labs, experienced instructors and a placement record you can check. Subh Sneh Private ITI in Govind Nagar offers the NCVT-approved 2-year Electrician trade, starting with safety training, plus a placement cell and scholarship support. Visit the campus and compare before you decide.",
+   "url": "https://subhsnehiti.com/electrician.html",
+   "lang": "en"
+  },
+  {
+   "q": "Can girls join ITI Electrician at Subh Sneh ITI?",
+   "a": "Yes. All trades at Subh Sneh ITI, Fitter, Electrician, Sewing Technology and COPA, are open to girls and boys.",
+   "url": "https://subhsnehiti.com/electrician.html",
+   "lang": "en"
+  },
+  {
+   "q": "How long is the ITI Electrician course?",
+   "a": "2 years. The course starts with basic safety practices and moves on to electricity, wiring systems, magnetism, electrical machines, and transmission and distribution.",
+   "url": "https://subhsnehiti.com/electrician.html",
+   "lang": "en"
+  },
+  {
+   "q": "Who can apply for ITI Electrician?",
+   "a": "Students who have passed class 10 from any recognised board (UP Board or CBSE). You should have studied Science in class 10. Admission is usually based on class 10 marks.",
+   "url": "https://subhsnehiti.com/electrician.html",
+   "lang": "en"
+  },
+  {
+   "q": "What jobs can I get after ITI Electrician?",
+   "a": "Electrician, wireman, electrical machine operator, technician, and supervisor after some experience. You can also join the Craft Instructor Training Scheme (CITS) to become an ITI instructor. Government employers include Indian Railways, electricity departments, Indian Oil, SAIL, GAIL, BHEL and BEL.",
+   "url": "https://subhsnehiti.com/electrician.html",
+   "lang": "en"
+  },
+  {
+   "q": "What is the salary after ITI Electrician?",
+   "a": "Usually Rs 14,000-20,000 per month to start. Apprenticeships pay a stipend of Rs 12,000-18,000 per month, and government departments and large companies usually start at Rs 18,000-28,000 per month.",
+   "url": "https://subhsnehiti.com/electrician.html",
+   "lang": "en"
+  },
+  {
+   "q": "How do I take admission at Subh Sneh ITI?",
+   "a": "Call 8840315353, fill in the online admission form, or visit us at 126/28 S Block, Govind Nagar, Kanpur - 208006 (near Nandlal Chauraha).",
+   "url": "https://subhsnehiti.com/electrician.html",
+   "lang": "en"
+  },
+  {
+   "q": "When is ITI admission 2027 at Subh Sneh ITI?",
+   "a": "Admissions for the 2027-28 session run from June 2027 to 28 August 2027. Visit us Monday to Saturday, 10:00 AM to 5:30 PM, or call 8840315353.",
+   "url": "https://subhsnehiti.com/fee.html",
+   "lang": "en"
+  },
+  {
+   "q": "How many seats are there in each trade?",
+   "a": "For 2026-27: Fitter 60 seats, Electrician 40 and Sewing Technology 40. COPA is offered through a partner ITI; our own COPA seats are coming soon.",
+   "url": "https://subhsnehiti.com/fee.html",
+   "lang": "en"
+  },
+  {
+   "q": "Can girls take admission at Subh Sneh ITI?",
+   "a": "Yes. All trades, Fitter, Electrician, Sewing Technology and COPA, are open to girls and boys.",
+   "url": "https://subhsnehiti.com/fee.html",
+   "lang": "en"
+  },
+  {
+   "q": "Who can apply for ITI at Subh Sneh ITI?",
+   "a": "For Fitter and Electrician you need to have passed class 10 with Science. For Sewing Technology you need to have passed class 8. For COPA (offered through a partner ITI) you need to have passed class 10.",
+   "url": "https://subhsnehiti.com/fee.html",
+   "lang": "en"
+  },
+  {
+   "q": "Is there an age limit?",
+   "a": "The maximum age is about 35 years.",
+   "url": "https://subhsnehiti.com/fee.html",
+   "lang": "en"
+  },
+  {
+   "q": "Which documents do I need?",
+   "a": "Aadhaar card, your class 10 marksheet (class 8 for Sewing Technology) and 4 passport-size photos.",
+   "url": "https://subhsnehiti.com/fee.html",
+   "lang": "en"
+  },
+  {
+   "q": "How do I apply online?",
+   "a": "Register on the UP SCVT portal, choose Subh Sneh ITI (ITI code 2728) and your trade. Seats are allotted on merit, based on your class 10 score. After allotment, bring your documents to the institute for verification.",
+   "url": "https://subhsnehiti.com/fee.html",
+   "lang": "en"
+  },
+  {
+   "q": "What is the fee at Subh Sneh ITI?",
+   "a": "The tuition fee is decided by NCVT/DGT and the government every year. Call 8840315353 or 7668045002 for this session's fee. With the UP Government scholarship, approximately the whole tuition fee is reimbursed as per government rules.",
+   "url": "https://subhsnehiti.com/fee.html",
+   "lang": "en"
+  },
+  {
+   "q": "Can I get a scholarship?",
+   "a": "Yes. The UP Government scholarship is open to students of all categories, with registration from around 1 July. The institute also has its own scholarship for students in need.",
+   "url": "https://subhsnehiti.com/fee.html",
+   "lang": "en"
+  },
+  {
+   "q": "कानपुर में फिटर के लिए सबसे अच्छा आईटीआई कौन सा है?",
+   "a": "NCVT मान्यता प्राप्त ऐसा आईटीआई चुनें जिसमें अच्छी वर्कशॉप, अनुभवी इंस्ट्रक्टर और जाँचने योग्य प्लेसमेंट रिकॉर्ड हो। शुभ स्नेह प्राइवेट आईटीआई, गोविंद नगर में NCVT मान्यता प्राप्त 2 साल का फिटर ट्रेड, वर्कशॉप ट्रेनिंग, प्लेसमेंट सेल और छात्रवृत्ति सहायता उपलब्ध है। फैसला करने से पहले कैंपस देखें और तुलना करें।",
+   "url": "https://subhsnehiti.com/fitter-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "आईटीआई फिटर कोर्स कितने साल का है?",
+   "a": "2 साल, छह-छह महीने के 4 सेमेस्टर, हर सेमेस्टर के अंत में परीक्षा।",
+   "url": "https://subhsnehiti.com/fitter-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "आईटीआई फिटर के लिए कौन आवेदन कर सकता है?",
+   "a": "किसी भी मान्यता प्राप्त बोर्ड (यूपी बोर्ड या सीबीएसई) से 10वीं पास छात्र, जिनके पास 10वीं में विज्ञान विषय रहा हो। एडमिशन आमतौर पर 10वीं के अंकों पर होता है।",
+   "url": "https://subhsnehiti.com/fitter-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "आईटीआई फिटर के बाद कौन सी नौकरी मिलती है?",
+   "a": "फिटर, मैकेनिकल फिटर, वेल्डर, मशीन ऑपरेटर, लेथ मशीन ऑपरेटर, टेक्नीशियन, ट्रेनर, और अनुभव के बाद सुपरवाइज़र। सरकारी नियोक्ताओं में भारतीय रेलवे, इंडियन ऑयल, NTPC, SAIL, GAIL, BHEL और BEL शामिल हैं।",
+   "url": "https://subhsnehiti.com/fitter-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "आईटीआई फिटर के बाद सैलरी कितनी मिलती है?",
+   "a": "शुरुआत में आमतौर पर Rs 14,000-20,000 प्रति माह। अप्रेंटिसशिप में Rs 12,000-18,000 प्रति माह स्टाइपेंड, और सरकारी विभागों व बड़ी कंपनियों में आमतौर पर Rs 18,000-28,000 प्रति माह से शुरुआत।",
+   "url": "https://subhsnehiti.com/fitter-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "Which is the best ITI for Fitter in Kanpur?",
+   "a": "Choose an NCVT-recognised ITI with a well-equipped workshop, experienced instructors and a placement record you can check. Subh Sneh Private ITI in Govind Nagar offers the NCVT-approved 2-year Fitter trade with workshop training, a placement cell and scholarship support. Visit the campus and compare before you decide.",
+   "url": "https://subhsnehiti.com/fitter.html",
+   "lang": "en"
+  },
+  {
+   "q": "Can girls join ITI Fitter at Subh Sneh ITI?",
+   "a": "Yes. All trades at Subh Sneh ITI, Fitter, Electrician, Sewing Technology and COPA, are open to girls and boys.",
+   "url": "https://subhsnehiti.com/fitter.html",
+   "lang": "en"
+  },
+  {
+   "q": "How long is the ITI Fitter course?",
+   "a": "2 years, divided into 4 semesters of six months each, with an exam at the end of every semester.",
+   "url": "https://subhsnehiti.com/fitter.html",
+   "lang": "en"
+  },
+  {
+   "q": "Who can apply for ITI Fitter?",
+   "a": "Students who have passed class 10 from any recognised board (UP Board or CBSE). You should have studied Science in class 10. Admission is usually based on class 10 marks.",
+   "url": "https://subhsnehiti.com/fitter.html",
+   "lang": "en"
+  },
+  {
+   "q": "What jobs can I get after ITI Fitter?",
+   "a": "Fitter, mechanical fitter, welder, machine operator, lathe machine operator, technician, trainer, and supervisor after some experience. Government employers include Indian Railways, Indian Oil, NTPC, SAIL, GAIL, BHEL and BEL.",
+   "url": "https://subhsnehiti.com/fitter.html",
+   "lang": "en"
+  },
+  {
+   "q": "What is the salary after ITI Fitter?",
+   "a": "Usually Rs 14,000-20,000 per month to start. Apprenticeships pay a stipend of Rs 12,000-18,000 per month, and government departments and large companies usually start at Rs 18,000-28,000 per month.",
+   "url": "https://subhsnehiti.com/fitter.html",
+   "lang": "en"
+  },
+  {
+   "q": "Who can get the UP scholarship for ITI?",
+   "a": "Scholarships are available for students of all categories (castes) at Subh Sneh ITI.",
+   "url": "https://subhsnehiti.com/gov_scholarship.html",
+   "lang": "en"
+  },
+  {
+   "q": "When does scholarship registration open?",
+   "a": "Registration usually opens from around 1 July.",
+   "url": "https://subhsnehiti.com/gov_scholarship.html",
+   "lang": "en"
+  },
+  {
+   "q": "How much scholarship do ITI students get?",
+   "a": "As per government rules, approximately the whole tuition fee is reimbursed as scholarship.",
+   "url": "https://subhsnehiti.com/gov_scholarship.html",
+   "lang": "en"
+  },
+  {
+   "q": "Which documents are needed for the UP scholarship?",
+   "a": "Income certificate (latest, for the admission year), online caste certificate, Aadhaar card, admission registration number, admission fee slip, passport-size photo, high school certificate and bank account details.",
+   "url": "https://subhsnehiti.com/gov_scholarship.html",
+   "lang": "en"
+  },
+  {
+   "q": "Where do I apply?",
+   "a": "On the official UP Government scholarship portal, scholarship.up.gov.in.",
+   "url": "https://subhsnehiti.com/gov_scholarship.html",
+   "lang": "en"
+  },
+  {
+   "q": "Which government jobs can I get after ITI Fitter?",
+   "a": "Railway Assistant Loco Pilot and Technician posts, technician posts in public-sector companies such as BHEL, NTPC and SAIL, defence tradesman posts and apprenticeships, and ITI instructor posts after CITS.",
+   "url": "https://subhsnehiti.com/government-jobs-after-iti.html",
+   "lang": "en"
+  },
+  {
+   "q": "Which government jobs can I get after ITI Electrician?",
+   "a": "Railway Assistant Loco Pilot and Technician posts, technician posts in state electricity departments and public-sector companies, defence tradesman posts, and ITI instructor posts after CITS.",
+   "url": "https://subhsnehiti.com/government-jobs-after-iti.html",
+   "lang": "en"
+  },
+  {
+   "q": "How do I find government job notifications?",
+   "a": "Follow the official Railway Recruitment Board, company and state government websites. Our placement cell also shares opportunities with trainees.",
+   "url": "https://subhsnehiti.com/government-jobs-after-iti.html",
+   "lang": "en"
+  },
+  {
+   "q": "Which is better, a government or a private ITI?",
+   "a": "Both lead to the same NCVT/SCVT certificate for the same trade. Government ITIs usually charge lower fees but have limited seats allotted strictly on merit. Private ITIs offer more seats, including management seats. Compare workshops, placement records and reviews of the actual institutes.",
+   "url": "https://subhsnehiti.com/government-vs-private-iti-kanpur.html",
+   "lang": "en"
+  },
+  {
+   "q": "Is the certificate the same from a government and a private ITI?",
+   "a": "Yes. The certificate is issued by the council (NCVT or SCVT), not by the institute, so it is the same for the same trade.",
+   "url": "https://subhsnehiti.com/government-vs-private-iti-kanpur.html",
+   "lang": "en"
+  },
+  {
+   "q": "Which is the best government ITI in Kanpur?",
+   "a": "Government ITI seats are allotted on merit through UP SCVT online counselling, so your class 10 marks decide where you get a seat. Check each institute's trades and seats on the UP SCVT portal. If you also want a private option, Subh Sneh ITI (SCVT code 2728) is in Govind Nagar.",
+   "url": "https://subhsnehiti.com/government-vs-private-iti-kanpur.html",
+   "lang": "en"
+  },
+  {
+   "q": "Are fees higher at private ITIs?",
+   "a": "Usually, yes. But the UP Government scholarship reimburses approximately the whole tuition fee for eligible students as per government rules.",
+   "url": "https://subhsnehiti.com/government-vs-private-iti-kanpur.html",
+   "lang": "en"
+  },
+  {
+   "q": "Can I apply to government and private ITIs together?",
+   "a": "Yes. You apply through the same UP SCVT portal, where you choose your preferred institutes and trades.",
+   "url": "https://subhsnehiti.com/government-vs-private-iti-kanpur.html",
+   "lang": "en"
+  },
+  {
+   "q": "कानपुर में सबसे अच्छा प्राइवेट आईटीआई कौन सा है?",
+   "a": "सबसे अच्छा आईटीआई आपके ट्रेड, प्लेसमेंट रिकॉर्ड, फीस और मान्यता पर निर्भर करता है। एडमिशन से पहले NCVT/SCVT मान्यता, वर्कशॉप, साल-वार प्लेसमेंट सूची और छात्रवृत्ति ज़रूर जाँचें, और कैंपस देखने जाएँ। शुभ स्नेह प्राइवेट आईटीआई, गोविंद नगर में NCVT मान्यता प्राप्त फिटर और इलेक्ट्रीशियन ट्रेड, प्लेसमेंट सेल और छात्रवृत्ति सहायता उपलब्ध है।",
+   "url": "https://subhsnehiti.com/hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "क्या शुभ स्नेह आईटीआई NCVT से मान्यता प्राप्त है?",
+   "a": "हाँ। शुभ स्नेह प्राइवेट आईटीआई के फिटर और इलेक्ट्रीशियन ट्रेड NCVT (भारत सरकार, DGT) से मान्यता प्राप्त हैं। संस्थान का NCVT MIS आईटीआई कोड PU09002115 है और UP SCVT आईटीआई कोड 2728 है।",
+   "url": "https://subhsnehiti.com/hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "आईटीआई एडमिशन 2027 कब से शुरू होगा?",
+   "a": "शुभ स्नेह आईटीआई में 2027-28 सत्र के लिए एडमिशन जून 2027 से 28 अगस्त 2027 तक होंगे। कार्यालय सोमवार से शनिवार, सुबह 10:00 से शाम 5:30 तक खुला रहता है।",
+   "url": "https://subhsnehiti.com/hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "क्या लड़कियाँ आईटीआई में एडमिशन ले सकती हैं?",
+   "a": "हाँ। शुभ स्नेह आईटीआई के सभी ट्रेड, फिटर, इलेक्ट्रीशियन, सीविंग टेक्नोलॉजी और कोपा, लड़कियों और लड़कों दोनों के लिए खुले हैं।",
+   "url": "https://subhsnehiti.com/hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "किस ट्रेड में कितनी सीटें हैं?",
+   "a": "2026-27 के लिए: फिटर 60, इलेक्ट्रीशियन 40 और सीविंग टेक्नोलॉजी 40 सीटें। कोपा अभी सहयोगी आईटीआई के माध्यम से; हमारी अपनी कोपा सीटें जल्द।",
+   "url": "https://subhsnehiti.com/hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "आईटीआई एडमिशन के लिए कौन से दस्तावेज़ चाहिए?",
+   "a": "आधार कार्ड, 10वीं की मार्कशीट (सीविंग टेक्नोलॉजी के लिए 8वीं) और 4 पासपोर्ट साइज़ फोटो।",
+   "url": "https://subhsnehiti.com/hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "क्या प्राइवेट आईटीआई का सर्टिफिकेट सरकारी नौकरी के लिए मान्य है?",
+   "a": "हाँ। सर्टिफिकेट संस्थान नहीं, बल्कि काउंसिल (NCVT या SCVT) जारी करती है, इसलिए मान्यता प्राप्त प्राइवेट आईटीआई का सर्टिफिकेट उसी ट्रेड में सरकारी आईटीआई के सर्टिफिकेट के बराबर माना जाता है।",
+   "url": "https://subhsnehiti.com/hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "क्या आईटीआई में छात्रवृत्ति मिलती है?",
+   "a": "हाँ। उत्तर प्रदेश सरकार की छात्रवृत्ति सभी वर्गों के छात्रों के लिए है; पंजीकरण लगभग 1 जुलाई से शुरू होता है और सरकारी नियमों के अनुसार लगभग पूरी ट्यूशन फीस की प्रतिपूर्ति होती है।",
+   "url": "https://subhsnehiti.com/hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "शुभ स्नेह आईटीआई कहाँ है?",
+   "a": "126/28 एस ब्लॉक, गोविंद नगर, कानपुर – 208006, नंदलाल चौराहे के पास; गोविंदपुरी रेलवे स्टेशन से लगभग 1 किमी और बारादेवी मेट्रो स्टेशन से लगभग 1.5 किमी। फोन: 8840315353।",
+   "url": "https://subhsnehiti.com/hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "Which ITI in Kanpur has the best placement?",
+   "a": "Ask every ITI for its year-wise placement list with company names, and check its job fair record. At Subh Sneh ITI, 1350+ students have been placed, Rojgar Mela 2025 brought more than 25 companies to campus, and recruiters include Tata Motors, Maruti Suzuki and Hero MotoCorp.",
+   "url": "https://subhsnehiti.com/ins_placement.html",
+   "lang": "en"
+  },
+  {
+   "q": "Which companies have hired Subh Sneh ITI trainees?",
+   "a": "Our recruiters include Tata Motors, Maruti Suzuki, Hero MotoCorp, L&T, Bajaj, Honda, TVS and Yazaki, as well as companies in Aurangabad, Manesar, Pune, Noida and around Kanpur.",
+   "url": "https://subhsnehiti.com/ins_placement.html",
+   "lang": "en"
+  },
+  {
+   "q": "Can I do an apprenticeship after ITI?",
+   "a": "Yes. An apprenticeship is paid on-the-job training with a company after ITI. You can apply on the government apprenticeship portal, apprenticeshipindia.gov.in, and the placement cell supports applications.",
+   "url": "https://subhsnehiti.com/ins_placement.html",
+   "lang": "en"
+  },
+  {
+   "q": "Is an apprenticeship compulsory after ITI?",
+   "a": "No. It is optional, but it is a good first step: you earn a stipend, gain experience and get a National Apprenticeship Certificate.",
+   "url": "https://subhsnehiti.com/iti-apprenticeship-guide.html",
+   "lang": "en"
+  },
+  {
+   "q": "How much stipend do ITI apprentices get?",
+   "a": "The government minimum was revised in September 2025 to between Rs 6,800 and Rs 12,300 a month depending on qualification, and companies can pay more. Check the current rate for ITI pass-outs on apprenticeshipindia.gov.in.",
+   "url": "https://subhsnehiti.com/iti-apprenticeship-guide.html",
+   "lang": "en"
+  },
+  {
+   "q": "Where do I apply for an apprenticeship?",
+   "a": "On the government apprenticeship portal, apprenticeshipindia.gov.in. Some companies also announce apprenticeships on their own websites.",
+   "url": "https://subhsnehiti.com/iti-apprenticeship-guide.html",
+   "lang": "en"
+  },
+  {
+   "q": "How long is an apprenticeship after ITI?",
+   "a": "Usually about a year for ITI pass-outs, but it depends on the trade and the company.",
+   "url": "https://subhsnehiti.com/iti-apprenticeship-guide.html",
+   "lang": "en"
+  },
+  {
+   "q": "क्या आईटीआई के बाद अप्रेंटिसशिप ज़रूरी है?",
+   "a": "नहीं, यह वैकल्पिक है, लेकिन अच्छी शुरुआत है: स्टाइपेंड, अनुभव और नेशनल अप्रेंटिसशिप सर्टिफिकेट मिलता है।",
+   "url": "https://subhsnehiti.com/iti-apprenticeship-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "आईटीआई अप्रेंटिस को कितना स्टाइपेंड मिलता है?",
+   "a": "सितंबर 2025 में सरकार ने न्यूनतम स्टाइपेंड योग्यता के अनुसार Rs 6,800 से Rs 12,300 प्रति माह किया; कंपनियाँ ज़्यादा भी दे सकती हैं। आईटीआई पास छात्रों की मौजूदा दर apprenticeshipindia.gov.in पर देखें।",
+   "url": "https://subhsnehiti.com/iti-apprenticeship-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "अप्रेंटिसशिप के लिए आवेदन कहाँ करें?",
+   "a": "सरकारी अप्रेंटिसशिप पोर्टल apprenticeshipindia.gov.in पर। कुछ कंपनियाँ अपनी वेबसाइट पर भी अप्रेंटिसशिप की सूचना देती हैं।",
+   "url": "https://subhsnehiti.com/iti-apprenticeship-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "आईटीआई के बाद अप्रेंटिसशिप कितने समय की होती है?",
+   "a": "आईटीआई पास छात्रों के लिए आमतौर पर लगभग एक साल, लेकिन यह ट्रेड और कंपनी पर निर्भर करता है।",
+   "url": "https://subhsnehiti.com/iti-apprenticeship-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "आईटीआई के बाद सबसे अच्छा विकल्प क्या है?",
+   "a": "यह आपके लक्ष्य पर निर्भर करता है। ज़्यादातर छात्रों के लिए अप्रेंटिसशिप अच्छी शुरुआत है: स्टाइपेंड, अनुभव और नेशनल अप्रेंटिसशिप सर्टिफिकेट मिलता है। आगे पढ़ना हो तो पॉलिटेक्निक लेटरल एंट्री एक विकल्प है।",
+   "url": "https://subhsnehiti.com/iti-ke-baad-kya-kare.html",
+   "lang": "hi"
+  },
+  {
+   "q": "क्या आईटीआई के बाद पॉलिटेक्निक कर सकते हैं?",
+   "a": "हाँ। उत्तर प्रदेश में आईटीआई पास छात्र JEECUP लेटरल एंट्री से पॉलिटेक्निक डिप्लोमा के दूसरे वर्ष में प्रवेश के लिए आवेदन कर सकते हैं। योग्यता के लिए हर साल का JEECUP ब्रोशर देखें।",
+   "url": "https://subhsnehiti.com/iti-ke-baad-kya-kare.html",
+   "lang": "hi"
+  },
+  {
+   "q": "क्या आईटीआई के बाद सरकारी नौकरी मिल सकती है?",
+   "a": "हाँ। भारतीय रेलवे (जैसे असिस्टेंट लोको पायलट और टेक्नीशियन), सरकारी कंपनियाँ, बिजली विभाग और रक्षा इकाइयाँ परीक्षा से आईटीआई पास छात्रों की भर्ती करती हैं। योग्यता के लिए हमेशा आधिकारिक अधिसूचना देखें।",
+   "url": "https://subhsnehiti.com/iti-ke-baad-kya-kare.html",
+   "lang": "hi"
+  },
+  {
+   "q": "क्या आईटीआई के बाद अपना काम शुरू कर सकते हैं?",
+   "a": "हाँ। कई इलेक्ट्रीशियन, फिटर और टेलर कुछ अनुभव के बाद अपना काम करते हैं। प्रधानमंत्री मुद्रा योजना के लोन से शुरुआती पूँजी में मदद मिल सकती है।",
+   "url": "https://subhsnehiti.com/iti-ke-baad-kya-kare.html",
+   "lang": "hi"
+  },
+  {
+   "q": "आईटीआई फिटर के बाद कौन सी सरकारी नौकरी मिलती है?",
+   "a": "रेलवे असिस्टेंट लोको पायलट और टेक्नीशियन, BHEL, NTPC और SAIL जैसी सरकारी कंपनियों में टेक्नीशियन, रक्षा में ट्रेड्समैन और अप्रेंटिसशिप, और CITS के बाद आईटीआई इंस्ट्रक्टर।",
+   "url": "https://subhsnehiti.com/iti-ke-baad-sarkari-naukri.html",
+   "lang": "hi"
+  },
+  {
+   "q": "आईटीआई इलेक्ट्रीशियन के बाद कौन सी सरकारी नौकरी मिलती है?",
+   "a": "रेलवे असिस्टेंट लोको पायलट और टेक्नीशियन, राज्य बिजली विभाग और सरकारी कंपनियों में टेक्नीशियन, रक्षा में ट्रेड्समैन, और CITS के बाद आईटीआई इंस्ट्रक्टर।",
+   "url": "https://subhsnehiti.com/iti-ke-baad-sarkari-naukri.html",
+   "lang": "hi"
+  },
+  {
+   "q": "सरकारी नौकरी की सूचना कहाँ मिलेगी?",
+   "a": "रेलवे भर्ती बोर्ड, कंपनियों और राज्य सरकार की आधिकारिक वेबसाइटें देखें। हमारा प्लेसमेंट सेल भी छात्रों के साथ अवसर साझा करता है।",
+   "url": "https://subhsnehiti.com/iti-ke-baad-sarkari-naukri.html",
+   "lang": "hi"
+  },
+  {
+   "q": "Which is better, ITI or polytechnic?",
+   "a": "Neither is better for everyone. ITI is shorter and practical, so you start earning sooner. A polytechnic diploma takes longer and leads to junior engineer roles. You can also do ITI first and join polytechnic later through lateral entry.",
+   "url": "https://subhsnehiti.com/iti-vs-polytechnic.html",
+   "lang": "en"
+  },
+  {
+   "q": "Can I join polytechnic after ITI?",
+   "a": "Yes. In Uttar Pradesh, ITI pass-outs can apply through JEECUP lateral entry for admission to the second year of a polytechnic diploma. Check the current JEECUP brochure for eligibility.",
+   "url": "https://subhsnehiti.com/iti-vs-polytechnic.html",
+   "lang": "en"
+  },
+  {
+   "q": "Is an ITI certificate valid for government jobs?",
+   "a": "Yes. Many government jobs, such as Railway Assistant Loco Pilot and Technician posts, accept class 10 plus an ITI certificate in listed trades.",
+   "url": "https://subhsnehiti.com/iti-vs-polytechnic.html",
+   "lang": "en"
+  },
+  {
+   "q": "How long is ITI compared with polytechnic?",
+   "a": "ITI takes 1 or 2 years depending on the trade; a polytechnic diploma takes 3 years, or 2 years with lateral entry.",
+   "url": "https://subhsnehiti.com/iti-vs-polytechnic.html",
+   "lang": "en"
+  },
+  {
+   "q": "आईटीआई और पॉलिटेक्निक में कौन बेहतर है?",
+   "a": "सबके लिए एक जवाब नहीं है। आईटीआई छोटा और प्रैक्टिकल है, इसलिए कमाई जल्दी शुरू होती है। पॉलिटेक्निक डिप्लोमा में ज़्यादा समय लगता है और जूनियर इंजीनियर की नौकरियाँ मिलती हैं। आप पहले आईटीआई करके बाद में लेटरल एंट्री से पॉलिटेक्निक भी कर सकते हैं।",
+   "url": "https://subhsnehiti.com/iti-ya-polytechnic.html",
+   "lang": "hi"
+  },
+  {
+   "q": "क्या आईटीआई के बाद पॉलिटेक्निक में प्रवेश मिल सकता है?",
+   "a": "हाँ। उत्तर प्रदेश में आईटीआई पास छात्र JEECUP लेटरल एंट्री से पॉलिटेक्निक डिप्लोमा के दूसरे वर्ष में प्रवेश के लिए आवेदन कर सकते हैं। योग्यता के लिए मौजूदा JEECUP ब्रोशर देखें।",
+   "url": "https://subhsnehiti.com/iti-ya-polytechnic.html",
+   "lang": "hi"
+  },
+  {
+   "q": "क्या आईटीआई सर्टिफिकेट सरकारी नौकरी के लिए मान्य है?",
+   "a": "हाँ। कई सरकारी नौकरियाँ, जैसे रेलवे असिस्टेंट लोको पायलट और टेक्नीशियन, सूचीबद्ध ट्रेड में 10वीं और आईटीआई सर्टिफिकेट स्वीकार करती हैं।",
+   "url": "https://subhsnehiti.com/iti-ya-polytechnic.html",
+   "lang": "hi"
+  },
+  {
+   "q": "आईटीआई और पॉलिटेक्निक कितने साल के होते हैं?",
+   "a": "आईटीआई ट्रेड के अनुसार 1 या 2 साल का; पॉलिटेक्निक डिप्लोमा 3 साल का, या लेटरल एंट्री से 2 साल का।",
+   "url": "https://subhsnehiti.com/iti-ya-polytechnic.html",
+   "lang": "hi"
+  },
+  {
+   "q": "Where can I check my NCVT ITI result?",
+   "a": "On the Skill India Digital portal (skillindiadigital.gov.in): log in with the details it asks for, such as your registration or roll number and date of birth, and open the result section. Older e-certificates can be verified on ncvtmis.gov.in.",
+   "url": "https://subhsnehiti.com/results.html",
+   "lang": "en"
+  },
+  {
+   "q": "How do I get my ITI marksheet and certificate?",
+   "a": "You can download the marksheet and e-certificate from the portal once results are declared. The institute gives printed copies to trainees when they arrive.",
+   "url": "https://subhsnehiti.com/results.html",
+   "lang": "en"
+  },
+  {
+   "q": "Which exams do ITI trainees take?",
+   "a": "A computer-based test (CBT) for theory and a practical exam in the trade workshop. Fitter trainees have an exam at the end of every semester.",
+   "url": "https://subhsnehiti.com/results.html",
+   "lang": "en"
+  },
+  {
+   "q": "How do I pay the exam fee?",
+   "a": "Current trainees can pay online by UPI. See the payment pages listed on this page, or ask at the office.",
+   "url": "https://subhsnehiti.com/results.html",
+   "lang": "en"
+  },
+  {
+   "q": "कानपुर में सीविंग टेक्नोलॉजी के लिए सबसे अच्छा आईटीआई कौन सा है?",
+   "a": "ऐसा मान्यता प्राप्त आईटीआई चुनें जिसमें चालू सीविंग लैब, अनुभवी इंस्ट्रक्टर और अप्रेंटिसशिप सहायता हो। शुभ स्नेह प्राइवेट आईटीआई, गोविंद नगर में 8वीं पास छात्रों के लिए 1 साल का सीविंग टेक्नोलॉजी ट्रेड, सिलाई मशीनों पर प्रैक्टिकल ट्रेनिंग, अप्रेंटिसशिप सहायता और छात्रवृत्ति मदद उपलब्ध है।",
+   "url": "https://subhsnehiti.com/sewing-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "आईटीआई सीविंग टेक्नोलॉजी कोर्स कितने साल का है?",
+   "a": "1 साल। इसमें 3 मॉड्यूल हैं: बेसिक ऑपरेशन, गारमेंट कंस्ट्रक्शन और स्पेशल टेक्निक।",
+   "url": "https://subhsnehiti.com/sewing-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "आईटीआई सीविंग टेक्नोलॉजी के लिए कौन आवेदन कर सकता है?",
+   "a": "किसी भी मान्यता प्राप्त बोर्ड से 8वीं पास छात्र।",
+   "url": "https://subhsnehiti.com/sewing-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "सीविंग टेक्नोलॉजी के बाद कौन सी नौकरी मिलती है?",
+   "a": "टेलर या ड्रेसमेकर, सीविंग रूम असिस्टेंट, पैटर्न कटर, ड्रेस डिज़ाइनर, फैब्रिक मशीन ऑपरेटर, टेक्नीशियन, ट्रेनर या शिक्षक, और अनुभव के बाद सुपरवाइज़र।",
+   "url": "https://subhsnehiti.com/sewing-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "सीविंग टेक्नोलॉजी के बाद सैलरी कितनी मिलती है?",
+   "a": "शुरुआत में आमतौर पर Rs 12,000-16,000 प्रति माह। अप्रेंटिसशिप में Rs 9,000-12,000 प्रति माह स्टाइपेंड, और सरकारी विभागों व बड़ी कंपनियों में आमतौर पर Rs 14,000-18,000 प्रति माह से शुरुआत।",
+   "url": "https://subhsnehiti.com/sewing-hindi.html",
+   "lang": "hi"
+  },
+  {
+   "q": "Which is the best ITI for Sewing Technology in Kanpur?",
+   "a": "Choose a recognised ITI with a working sewing lab, experienced instructors and apprenticeship support. Subh Sneh Private ITI in Govind Nagar offers the 1-year Sewing Technology trade for class 8 pass students, with practical training on sewing machines, apprenticeship support and scholarship help.",
+   "url": "https://subhsnehiti.com/sewing.html",
+   "lang": "en"
+  },
+  {
+   "q": "Can girls join ITI Sewing Technology at Subh Sneh ITI?",
+   "a": "Yes. All trades at Subh Sneh ITI, Fitter, Electrician, Sewing Technology and COPA, are open to girls and boys.",
+   "url": "https://subhsnehiti.com/sewing.html",
+   "lang": "en"
+  },
+  {
+   "q": "How long is the ITI Sewing Technology course?",
+   "a": "1 year. It has 3 modules: basic operations, garment construction and special techniques.",
+   "url": "https://subhsnehiti.com/sewing.html",
+   "lang": "en"
+  },
+  {
+   "q": "Who can apply for ITI Sewing Technology?",
+   "a": "Students who have passed class 8 from any recognised board.",
+   "url": "https://subhsnehiti.com/sewing.html",
+   "lang": "en"
+  },
+  {
+   "q": "What jobs can I get after ITI Sewing Technology?",
+   "a": "Tailor or dressmaker, sewing room assistant, pattern cutter, dress designer, fabric machine operator, technician, trainer or teacher, and supervisor after some experience.",
+   "url": "https://subhsnehiti.com/sewing.html",
+   "lang": "en"
+  },
+  {
+   "q": "What is the salary after ITI Sewing Technology?",
+   "a": "Usually Rs 12,000-16,000 per month to start. Apprenticeships pay a stipend of Rs 9,000-12,000 per month, and government departments and large companies usually start at Rs 14,000-18,000 per month.",
+   "url": "https://subhsnehiti.com/sewing.html",
+   "lang": "en"
+  },
+  {
+   "q": "What is the best option after ITI?",
+   "a": "It depends on your goal. An apprenticeship is a good first step for most trainees: you earn a stipend, gain experience and get a National Apprenticeship Certificate. If you want to study further, polytechnic lateral entry is an option.",
+   "url": "https://subhsnehiti.com/what-to-do-after-iti.html",
+   "lang": "en"
+  },
+  {
+   "q": "Can I do polytechnic after ITI?",
+   "a": "Yes. In Uttar Pradesh, ITI pass-outs can apply through JEECUP lateral entry for admission to the second year of a polytechnic diploma. Check the current JEECUP brochure for eligibility.",
+   "url": "https://subhsnehiti.com/what-to-do-after-iti.html",
+   "lang": "en"
+  },
+  {
+   "q": "Can I get a government job after ITI?",
+   "a": "Yes. Indian Railways (for example Assistant Loco Pilot and Technician posts), public-sector companies, electricity departments and defence units recruit ITI holders through exams. Always check the official notification for eligibility.",
+   "url": "https://subhsnehiti.com/what-to-do-after-iti.html",
+   "lang": "en"
+  },
+  {
+   "q": "Can I start my own business after ITI?",
+   "a": "Yes. Many Electricians, Fitters and tailors work for themselves after gaining some experience. Loans under the PM Mudra Yojana can help with starting capital.",
+   "url": "https://subhsnehiti.com/what-to-do-after-iti.html",
+   "lang": "en"
+  }
+ ]
+}
