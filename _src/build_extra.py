@@ -712,7 +712,8 @@ def pay_page(p):
 # ====================================================================== about: key facts (entity page for Google and AI answers)
 ABOUT_FAQ = [
     ("Is Subh Sneh ITI a government or a private ITI?", "Subh Sneh ITI is a private ITI (Subh Sneh Private ITI) in Govind Nagar, Kanpur. Its certificates are issued by the council (NCVT or SCVT), not by the institute, so they are treated the same as government ITI certificates for the same trade."),
-    ("Is Subh Sneh ITI recognised?", f'Yes. The Fitter and Electrician trades are NCVT-approved, and the institute&rsquo;s UP SCVT ITI code is 2728, which you choose during online admission on the <a href="{SCVT}" target="_blank" rel="noopener" class="text-blue-700 font-bold underline">UP SCVT portal</a>.'),
+    ("Is Subh Sneh ITI NCVT approved?", "Yes. The Fitter and Electrician trades at Subh Sneh Private ITI are approved by NCVT (National Council for Vocational Training, DGT, Government of India), and the institute&rsquo;s NCVT MIS ITI code is PU09002115. Trainees in these trades take the All India Trade Test and receive the National Trade Certificate (NTC). Quote the code PU09002115 when you check the institute on the official DGT/NCVT portals."),
+    ("Is Subh Sneh ITI recognised?", f'Yes. The Fitter and Electrician trades are NCVT-approved (NCVT MIS ITI code PU09002115), and the institute&rsquo;s UP SCVT ITI code is 2728, which you choose during online admission on the <a href="{SCVT}" target="_blank" rel="noopener" class="text-blue-700 font-bold underline">UP SCVT portal</a>.'),
     ("When was Subh Sneh ITI established?", "Subh Sneh ITI has been running in Govind Nagar, Kanpur since 2012."),
     ("Which trades does Subh Sneh ITI offer?", "Fitter (2 years, 60 seats) and Electrician (2 years, 40 seats) for class 10 pass students, and Sewing Technology (1 year, 40 seats) for class 8 pass students. COPA (1 year) is offered through a partner ITI, and the institute&rsquo;s own COPA seats are coming soon. All trades are open to girls and boys."),
     ("Who is the principal of Subh Sneh ITI?", "Sneh Sachan is the principal of Subh Sneh Private ITI."),
@@ -723,7 +724,9 @@ ABOUT_FAQ = [
 ABOUT_FACTS = [
     ("Full name", "Subh Sneh Private ITI (SUBH SNEH I.T.I.)"),
     ("Type", "Private Industrial Training Institute (ITI)"),
-    ("Recognition", "NCVT-approved Fitter and Electrician trades; UP SCVT ITI code 2728"),
+    ("Recognition", "NCVT-approved Fitter and Electrician trades (DGT, Government of India)"),
+    ("NCVT MIS ITI code", "PU09002115"),
+    ("UP SCVT ITI code", "2728 (choose this code for online admission on the UP SCVT portal)"),
     ("Established", "2012"),
     ("Trades", 'Fitter (2 years), Electrician (2 years), Sewing Technology (1 year); COPA (1 year) through a partner ITI'),
     ("Seats (2026-27)", "Fitter 60, Electrician 40, Sewing Technology 40"),
@@ -750,7 +753,7 @@ def about_page():
                  "Subh Sneh Private ITI is a private Industrial Training Institute in Govind Nagar, Kanpur, running since 2012. It trains Fitters, Electricians and Sewing Technology students, with a placement cell and UP Government scholarship support.",
                  img=("image/home/building-1000.webp", "Subh Sneh Private ITI building at 126/28 S Block, Govind Nagar, Kanpur", 1000, 646), overlap=True,
                  floats=[("star", "Since 2012", "Govind Nagar, Kanpur"), ("badge", "SCVT 2728", "ITI code")])
-            + overlap(fact_cards([("calendar", "Established", "2012"), ("badge", "UP SCVT ITI code", "2728"), ("wrench", "Trades", "Fitter, Electrician, Sewing, COPA"), ("pin", "Location", "Govind Nagar, Kanpur")]))
+            + overlap(fact_cards([("calendar", "Established", "2012"), ("badge", "NCVT MIS code", "PU09002115"), ("form", "UP SCVT ITI code", "2728"), ("wrench", "Trades", "Fitter, Electrician, Sewing, COPA")]))
             + section(heading("Key facts", "Subh Sneh ITI at a glance") + compare_table(["Fact", "Subh Sneh Private ITI"], ABOUT_FACTS), narrow=True)
             + section(heading("Trades", "Trades, duration and seats") + trades, bg="white")
             + section(heading("Campus", "Facilities") + chips(["Fitter workshop and engine training", "Electrical lab", "Sewing lab", "Computer lab with free Wi-Fi",
@@ -763,7 +766,7 @@ def about_page():
                "inLanguage": "en", "mainEntity": {"@id": ORG_ID}}, ORG_SCHEMA, faq_schema(ABOUT_FAQ)]
     return page(site, "about.html", [HOME, ("About us", None)], body, schema=schema,
                 title="About Subh Sneh Private ITI, Kanpur: Key Facts & Trades",
-                desc="Key facts about Subh Sneh Private ITI, Govind Nagar, Kanpur: running since 2012, UP SCVT code 2728, NCVT Fitter and Electrician trades, seats and contact.")
+                desc="Key facts about Subh Sneh Private ITI, Govind Nagar, Kanpur: since 2012, NCVT MIS code PU09002115, UP SCVT code 2728, NCVT Fitter and Electrician trades, seats and contact.")
 
 
 # ====================================================================== 404 page (served by .htaccess ErrorDocument for any missing URL)
@@ -943,7 +946,7 @@ def enquiry_page():
                 </div>
                 {hr}
                 <div class="rounded-2xl bg-gray-50 border border-gray-200 p-4">
-                    <label class="flex items-start gap-3 cursor-pointer"><input type="checkbox" name="consent" aria-describedby="enq-consent-err" class="mt-0.5 w-5 h-5 accent-blue-800 flex-shrink-0"><span class="text-gray-800">I agree that Subh Sneh ITI may call me or send me a WhatsApp message about admission. <span class="text-red-600">*</span><span lang="hi" class="block text-sm text-gray-600">मैं सहमत हूँ कि शुभ स्नेह आईटीआई एडमिशन के बारे में मुझे कॉल या व्हाट्सऐप कर सकता है।</span></span></label>
+                    <label class="flex items-start gap-3 cursor-pointer"><input type="checkbox" name="consent" aria-describedby="enq-consent-err" class="mt-0.5 w-5 h-5 accent-blue-800 flex-shrink-0"><span class="text-gray-800">I agree that Subh Sneh ITI may call me or send me a WhatsApp message about admission (<a href="privacy.html" target="_blank" class="text-blue-800 underline">privacy policy</a>). <span class="text-red-600">*</span><span lang="hi" class="block text-sm text-gray-600">मैं सहमत हूँ कि शुभ स्नेह आईटीआई एडमिशन के बारे में मुझे कॉल या व्हाट्सऐप कर सकता है।</span></span></label>
                     {_err("enq-consent-err", "consent")}
                 </div>
                 <div data-ss-fail class="hidden mt-5 rounded-2xl bg-amber-50 border border-amber-200 p-4 text-amber-900" role="alert" hidden>
@@ -1031,6 +1034,129 @@ def enquiry_page():
 
 
 # ====================================================================== build
+# ====================================================================== legal pages (privacy policy, terms of use), linked from the footer
+LEGAL_UPDATED = ("2026-12-05", "5 December 2026")
+_A = 'class="text-blue-700 font-bold underline"'
+PRIVACY = [
+    ("p", "This policy explains what personal information Subh Sneh Private ITI (&ldquo;we&rdquo;) collects through subhsnehiti.com, why we collect it "
+          "and what you can ask us to do with it. We follow India&rsquo;s Digital Personal Data Protection Act, 2023."),
+    ("h2", "Who we are"),
+    ("p", "Subh Sneh Private ITI, 126/28 S Block, Govind Nagar, Kanpur, Uttar Pradesh 208006. Email: subhsnehiti@gmail.com. Phone: 8840315353. "
+          "For any question about your information, contact the principal at this address, email or phone number."),
+    ("h2", "What we collect"),
+    ("ul", [f'<strong>Admission enquiry and call-back forms</strong> (<a href="admission-enquiry.html" {_A}>admission enquiry</a> and the short form on our pages): '
+            "name, mobile number, WhatsApp number, whether you are the student or a parent, the trade you are interested in, qualification, address and "
+            "PIN code, the topics you ask about, your message and a good time to call.",
+            "<strong>Calls, WhatsApp messages and emails</strong> you send us: whatever you choose to share.",
+            "<strong>Fee-payment pages</strong>: some of these pages link to Google Forms where you send your payment details to us. Google Forms is run by Google.",
+            "We do not ask for Aadhaar numbers, bank passwords, card details or OTPs on this website. Never share an OTP with anyone who calls in our name."]),
+    ("h2", "Why we use it"),
+    ("ul", ["To call you back or reply on WhatsApp about admission, trades, fees, scholarships and placement.",
+            "To help you with the admission steps you ask about.",
+            "We do not sell or rent your information, and we do not use it for anything unrelated to your enquiry."]),
+    ("h2", "How the enquiry form sends your details"),
+    ("p", "Depending on how the form is set up, it either opens WhatsApp with your details already typed (you choose whether to press Send, and the message "
+          "is then handled by WhatsApp) or sends your details to a private Google Sheet that only our admission staff can open. "
+          "If you do not tick the consent box, the form is not sent."),
+    ("h2", "Who can see it"),
+    ("ul", ["Our admission and office staff, only to answer your enquiry.",
+            "Service providers that run the tools we use: Google (Google Sheets and Google Forms), WhatsApp (Meta) and Hostinger, which hosts this website.",
+            "Government bodies, if the law requires it."]),
+    ("h2", "How long we keep it"),
+    ("p", "We keep enquiry details until the end of the admission session they relate to and for up to one more year, then delete them. If you take admission, "
+          "your admission records are kept as the council and government rules require."),
+    ("h2", "Cookies, ads and maps"),
+    ("ul", ["Our own pages do not set tracking cookies.",
+            'Some pages show Google AdSense ads. Google and its partners use cookies to show ads based on your visits to this and other websites. '
+            f'You can turn off personalised ads in <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener" {_A}>Google Ads Settings</a>. '
+            f'See <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener" {_A}>how Google uses information from sites that use its services</a>.',
+            "Our location maps are embedded from Google Maps, which may set its own cookies when the map loads.",
+            "Like every website, our hosting server keeps short technical logs (IP address, browser and page requested) for security and to keep the site running."]),
+    ("h2", "Students under 18"),
+    ("p", "Many of our students are under 18. If you are under 18, please fill in the form together with a parent or guardian, or ask them to fill it in. "
+          "The form has a &ldquo;Parent / guardian&rdquo; option for this."),
+    ("h2", "Your rights"),
+    ("ul", ["Ask what information we hold about you.",
+            "Ask us to correct it, or to delete it.",
+            "Withdraw your consent at any time: reply &ldquo;STOP&rdquo; on WhatsApp or call 8840315353, and we will stop contacting you.",
+            "Complain to us first at subhsnehiti@gmail.com. We will reply as soon as possible, and within 30 days. You can also approach the Data Protection Board of India."]),
+    ("h2", "Keeping it safe"),
+    ("p", "This website uses HTTPS, and only the staff who need your details can open them."),
+    ("h2", "Changes to this policy"),
+    ("p", "If we change this policy, we will update this page and the date at the top."),
+]
+TERMS = [
+    ("p", "These terms apply when you use subhsnehiti.com, the website of Subh Sneh Private ITI, Govind Nagar, Kanpur. By using the website you accept them."),
+    ("h2", "Information on this website"),
+    ("ul", ["We try to keep every page correct and up to date, but mistakes can happen.",
+            "Fees, seats, admission dates, scholarships, exam dates and rules are set by NCVT/DGT, UP SCVT and the government, and they can change. "
+            f'The official notices on <a href="https://www.scvtup.in/" target="_blank" rel="noopener" {_A}>scvtup.in</a> and '
+            f'<a href="https://dgt.gov.in/" target="_blank" rel="noopener" {_A}>dgt.gov.in</a> are the final word.',
+            "Please confirm important details with our office (8840315353) before you pay a fee or make a decision."]),
+    ("h2", "An enquiry is not an admission"),
+    ("p", "Sending an enquiry form does not book a seat. Admission happens through UP SCVT online counselling or a management seat at the institute, "
+          "after document checks and payment of the fee."),
+    ("h2", "Fees and payments"),
+    ("ul", ["Pay only by the methods shown on our official fee pages or at the institute office, and keep your receipt.",
+            "We will never ask for your OTP, UPI PIN or bank password.",
+            "Refunds, if any, follow the rules of the council and the institute. Ask the office before you pay."]),
+    ("h2", "Placement"),
+    ("p", "We help trainees with campus interviews, job fairs and apprenticeships. Selection depends on the employer and on the trainee, so a job is not guaranteed. "
+          "Past placement figures do not promise future results."),
+    ("h2", "Using our content"),
+    ("ul", ["The text, photos and logo on this website belong to Subh Sneh Private ITI. Do not copy them for commercial use without our written permission.",
+            "You may quote short facts with a link to the page they come from.",
+            "Names such as NCVT, SCVT, DGT and the company names in our placement section belong to their owners and are used only to give information."]),
+    ("h2", "Fair use of the website"),
+    ("p", "Do not send false or spam enquiries, try to break into the website or use it for anything illegal."),
+    ("h2", "Links to other websites"),
+    ("p", "We link to government portals and other useful websites. We are not responsible for their content or for how they handle your information."),
+    ("h2", "Liability"),
+    ("p", "The website is provided as it is. As far as the law allows, we are not responsible for loss caused by relying on information on the website "
+          "without confirming it with our office."),
+    ("h2", "Privacy"),
+    ("p", f'How we handle your information is explained in our <a href="privacy.html" {_A}>privacy policy</a>.'),
+    ("h2", "Law and contact"),
+    ("p", "These terms follow the laws of India, and the courts at Kanpur, Uttar Pradesh have jurisdiction. "
+          "Questions: subhsnehiti@gmail.com or 8840315353, Monday to Saturday, 10:00 AM to 5:30 PM."),
+]
+
+
+def legal_blocks(blocks):
+    out = []
+    for kind, val in blocks:
+        if kind == "h2":
+            out.append(f'<h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 mt-10 mb-4">{val}</h2>')
+        elif kind == "p":
+            out.append(f'<p class="text-lg text-gray-700 leading-relaxed mb-4">{val}</p>')
+        elif kind == "ul":
+            out.append('<ul class="list-disc pl-6 space-y-2 text-lg text-gray-700 leading-relaxed mb-4 marker:text-blue-700">'
+                       + "".join(f"<li>{li}</li>" for li in val) + "</ul>")
+    return "".join(out)
+
+
+def legal_page(rel_path, name, title, desc, lead, blocks):
+    body = (hero(name, [HOME], "Subh Sneh Private ITI", name, lead)
+            + section('<article class="max-w-3xl mx-auto">'
+                      + f'<p class="text-sm font-semibold text-gray-500 mb-6">Last updated: <time datetime="{LEGAL_UPDATED[0]}">{LEGAL_UPDATED[1]}</time></p>'
+                      + legal_blocks(blocks) + "</article>", bg="white"))
+    schema = [{"@context": "https://schema.org", "@type": "WebPage", "name": name, "url": BASE + rel_path, "inLanguage": "en",
+               "dateModified": LEGAL_UPDATED[0], "publisher": {"@id": ORG_ID}}]
+    return page(site, rel_path, [HOME, (name, None)], body, title=title, desc=desc, schema=schema)
+
+
+def privacy_page():
+    return legal_page("privacy.html", "Privacy policy", "Privacy Policy | Subh Sneh Private ITI, Kanpur",
+                      "How Subh Sneh Private ITI, Kanpur collects, uses and protects the details you send through the admission enquiry form, and your rights.",
+                      "What we collect through this website, why, who can see it and how to ask us to correct or delete it.", PRIVACY)
+
+
+def terms_page():
+    return legal_page("terms.html", "Terms of use", "Terms of Use | Subh Sneh Private ITI, Kanpur",
+                      "Terms for using subhsnehiti.com, the website of Subh Sneh Private ITI, Kanpur: information accuracy, enquiries, fees, placement and content use.",
+                      "The rules for using subhsnehiti.com, in plain language.", TERMS)
+
+
 if __name__ == "__main__":
     for rel_path, t in HT.items():
         write(rel_path, hindi_trade(rel_path, t))
@@ -1044,4 +1170,6 @@ if __name__ == "__main__":
     write("about.html", about_page())
     write("admission-enquiry.html", enquiry_page())
     write("404.html", not_found_page())
+    write("privacy.html", privacy_page())
+    write("terms.html", terms_page())
     # sitemap.xml is written by _src/make_sitemap.py (run it last)

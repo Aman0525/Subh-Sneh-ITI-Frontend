@@ -87,7 +87,8 @@ ORG_SCHEMA = {
     "image": [BASE + "image/building-1600.webp", BASE + "image/og-image.jpg"],
     "description": ("Subh Sneh Private ITI is a private Industrial Training Institute (ITI) in Govind Nagar, Kanpur, Uttar Pradesh, "
                     "running since 2012. It offers the NCVT-approved Fitter and Electrician trades and Sewing Technology, with COPA through "
-                    "a partner ITI. All trades are open to girls and boys, with a placement cell and UP Government scholarship support."),
+                    "a partner ITI. All trades are open to girls and boys, with a placement cell and UP Government scholarship support. "
+                    "NCVT MIS ITI code: PU09002115. UP SCVT ITI code: 2728."),
     "foundingDate": "2012",
     "telephone": "+91-8840315353",
     "email": "subhsnehiti@gmail.com",
@@ -95,7 +96,8 @@ ORG_SCHEMA = {
                 "addressLocality": "Kanpur", "addressRegion": "Uttar Pradesh", "postalCode": "208006", "addressCountry": "IN"},
     "hasMap": MAPS,
     "areaServed": [{"@type": "City", "name": "Kanpur"}, {"@type": "State", "name": "Uttar Pradesh"}],
-    "identifier": [{"@type": "PropertyValue", "propertyID": "UP SCVT ITI code", "value": "2728"}],
+    "identifier": [{"@type": "PropertyValue", "propertyID": "NCVT MIS ITI code", "value": "PU09002115"},
+                   {"@type": "PropertyValue", "propertyID": "UP SCVT ITI code", "value": "2728"}],
     "contactPoint": [
         {"@type": "ContactPoint", "contactType": "admissions", "telephone": "+91-8840315353", "email": "subhsnehiti@gmail.com",
          "availableLanguage": ["English", "Hindi"], "areaServed": "IN"},

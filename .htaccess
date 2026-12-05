@@ -2,6 +2,7 @@
 # Added 2026-11-27 (SEO + safety). Keep this block at the top.
 # ------------------------------------------------------------------
 AddDefaultCharset UTF-8
+AddType "text/markdown; charset=utf-8" .md
 
 # Friendly "page not found" page (still sends the 404 status, so search engines drop dead links)
 ErrorDocument 404 /404.html
@@ -20,6 +21,15 @@ RewriteRule (^|/)\. - [F,L]
 RewriteRule \.(tar|gz|tgz|zip|rar|7z|sql|bak|old|log|env|pem|key)$ - [F,NC,L]
 RewriteRule ^_src(/|$) - [F,L]
 
+# 2b) AI agents that ask for Markdown ("Accept: text/markdown") get the page's Markdown copy at the
+#     same address (fitter.html -> fitter.html.md, made by _src/make_markdown.py). Browsers never send this.
+RewriteCond %{HTTP:Accept} text/markdown [NC]
+RewriteCond %{REQUEST_FILENAME}index.html.md -f
+RewriteRule ^$ index.html.md [L]
+RewriteCond %{HTTP:Accept} text/markdown [NC]
+RewriteCond %{REQUEST_FILENAME}.md -f
+RewriteRule ^(.+\.html)$ $1.md [L]
+
 # 3) Pages removed from the site: tell search engines they are gone (410)
 RewriteRule ^(readme\.html|default\.php|workInProgress\.html|Vehicle_Number_Plate_Details\.html\.html|training-certificate_Shruti_Sachan\.pdf)$ - [G,NC,L]
 
@@ -34,6 +44,18 @@ RewriteRule ^garden\.html$ https://subhsnehiti.com/itlab.html [R=301,L]
 <FilesMatch "\.csv$">
 Header set Cache-Control "no-cache, must-revalidate"
 Header set X-Robots-Tag "noindex"
+</FilesMatch>
+</IfModule>
+
+# 4d) Markdown copies: UTF-8 text, never indexed or cached on their own; pages vary by Accept
+<IfModule mod_headers.c>
+<FilesMatch "\.md$">
+Header set X-Robots-Tag "noindex"
+Header set Cache-Control "no-store"
+Header append Vary "Accept"
+</FilesMatch>
+<FilesMatch "\.html$">
+Header append Vary "Accept"
 </FilesMatch>
 </IfModule>
 

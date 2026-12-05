@@ -9,7 +9,8 @@ python3 -I _src/build_extra.py .       # Hindi trade pages, career guides, downl
 python3 -I _src/home_sections.py .     # homepage body between <!-- home:start --> and <!-- home:end -->
 python3 -I _src/make_prospectus.py .   # only when prospectus content changes: downloads/subh-sneh-iti-prospectus-2027-28.pdf
 npx -y tailwindcss@3.4.17 -c _src/tailwind.config.js -i _src/input.css -o all/site.css --minify
-python3 -I _src/make_sitemap.py .      # LAST: sitemap.xml with accurate <lastmod> (hashes in _src/data/sitemap-state.json)
+python3 -I _src/make_sitemap.py .      # sitemap.xml with accurate <lastmod> (hashes in _src/data/sitemap-state.json)
+python3 -I _src/make_markdown.py .     # LAST: Markdown copies (page.html.md) for AI agents, from the pages in sitemap.xml
 ```
 
 After uploading: `python3 -I _src/indexnow.py .` sends the pages changed today to Bing/IndexNow (`--all` sends every page).
@@ -22,6 +23,8 @@ After uploading: `python3 -I _src/indexnow.py .` sends the pages changed today t
 - Staff-editable data (no rebuild needed): see `HOW-TO-UPDATE-DATA.md`.
 - Shared structured data (organisation, website, courses) lives in `_src/sitekit.py` (ORG_SCHEMA, WEBSITE_SCHEMA, course_schema). Update facts there.
 - `llms.txt` (site root) is a hand-written summary for AI crawlers: update it when trades, seats, dates or contact details change.
+- Markdown for AI agents: `make_markdown.py` writes `fitter.html.md` (etc.) next to each indexable page. `.htaccess` (rule 2b) serves that copy at the normal address when a client sends `Accept: text/markdown`; browsers never send it, and every `.md` file is `noindex`. Never edit the `.md` files by hand.
+- Legal pages: `privacy.html` and `terms.html` are built by `privacy_page()` / `terms_page()` in `_src/build_extra.py` (`PRIVACY`, `TERMS`). Update the privacy policy whenever the form starts collecting something new or a new third-party service (analytics, chat widget) is added.
 - Link-preview images: builders make JPEG copies of page photos in `image/og/` automatically (WhatsApp does not show WebP/AVIF reliably).
 - Promotion steps outside the website (Search Console, Bing, Business Profile, directories): `_src/SEO-PROMOTION-KIT.md`.
 
@@ -30,8 +33,10 @@ After uploading: `python3 -I _src/indexnow.py .` sends the pages changed today t
 From the site folder (leaves out the build files, git history and macOS files):
 
 ```
-zip -qr -X ../subhsnehiti-upload.zip . -x "_src/*" -x ".git/*" -x ".gitignore" -x "README.md" -x "*.DS_Store" -x "*/__pycache__/*"
+zip -qr -X ../subhsnehiti-upload.zip . -x "_src/*" -x ".git/*" -x ".gitignore" -x "README.md" -x "*.DS_Store" -x "*/__pycache__/*" -x "data/" -x "data/*"
 ```
+
+`data/` is left out because staff edit those CSV files on the server; upload it only the first time (or when a file is added).
 
 ## Git
 

@@ -479,6 +479,7 @@ def quick_html():
 # ------------------------------------------------------------------ 9. FAQ
 HOME_FAQ = [
     ("Which trades does Subh Sneh ITI offer?", 'Fitter (2 years, 60 seats), Electrician (2 years, 40 seats) and Sewing Technology (1 year, 40 seats). COPA (computer trade, 1 year) is offered through our partner ITI, and our own COPA seats are coming soon. See the <a href="fitter.html" class="text-blue-700 font-bold underline">Fitter</a>, <a href="electrician.html" class="text-blue-700 font-bold underline">Electrician</a> and <a href="sewing.html" class="text-blue-700 font-bold underline">Sewing Technology</a> pages.'),
+    ("Is Subh Sneh ITI NCVT approved?", "Yes. The Fitter and Electrician trades are NCVT-approved, and the institute&rsquo;s NCVT MIS ITI code is PU09002115. Its UP SCVT ITI code is 2728, which you choose during online admission."),
     ("When does admission for 2027-28 start?", "Admission for the 2027-28 session runs from June 2027 to 28 August 2027. The office is open Monday to Saturday, 10:00 AM to 5:30 PM."),
     ("What is the eligibility for ITI admission?", "Fitter and Electrician: class 10 pass with Science. Sewing Technology: class 8 pass. COPA: class 10 pass."),
     ("What is the fee, and is there a scholarship?", "The tuition fee is set each year by NCVT/DGT and the government; call 8840315353 for this session&rsquo;s fee. The UP Government scholarship reimburses approximately the whole tuition fee for eligible students, as per government rules."),

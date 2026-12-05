@@ -121,7 +121,7 @@ PAGES["WhySubhSnehITIBest.html"] = dict(
                       'Why choose <span class="text-gradient">Subh Sneh ITI</span>?',
                       "A recognised private ITI offering Fitter, Electrician and Sewing Technology, with a placement cell, apprenticeship support, scholarships and an active campus life.",
                       img=("image/og-image.jpg", "Subh Sneh Private ITI building in Govind Nagar, Kanpur", 1200, 630), overlap=True,
-                      badges=[ic("badge", "w-4 h-4 text-yellow-300") + "NCVT recognised", ic("form", "w-4 h-4 text-yellow-300") + "SCVT code 2728"],
+                      badges=[ic("badge", "w-4 h-4 text-yellow-300") + "NCVT code PU09002115", ic("form", "w-4 h-4 text-yellow-300") + "SCVT code 2728"],
                       floats=[("users", "1350+", "Students placed"), ("star", "15+", "Instructors")])
     + overlap(stats([("4+", "Popular courses"), ("15+", "Instructors"), ("1350+", "Students placed"), ("1500+", "Happy students")]))
     + section(heading("Benefits", "Benefits of joining Subh Sneh ITI") + cards([
@@ -860,12 +860,12 @@ REL.update({
 GUIDE_FAQ = [
     ("Which is the best private ITI in Kanpur?", "It depends on the trade you want, the placement record, the fees and the recognition of the institute. Check NCVT/SCVT recognition, visit the workshop, ask for the year-wise placement list and read reviews before you decide. Subh Sneh Private ITI in Govind Nagar offers NCVT-approved Fitter and Electrician and Sewing Technology (COPA through a partner ITI), open to girls and boys, with a placement cell and scholarship support."),
     ("Is a certificate from a private ITI valid for government jobs?", "Yes. The certificate is issued by the council (NCVT or SCVT), not by the institute, so a certificate from a recognised private ITI is treated the same as one from a government ITI for the same trade."),
-    ("How do I check whether an ITI is recognised?", "Ask the institute for its NCVT/SCVT affiliation and ITI code, and check it on the official DGT (dgt.gov.in) or UP SCVT (scvtup.in) websites. Subh Sneh ITI&rsquo;s SCVT code is 2728."),
+    ("How do I check whether an ITI is recognised?", "Ask the institute for its NCVT/SCVT affiliation and ITI code, and check it on the official DGT (dgt.gov.in) or UP SCVT (scvtup.in) websites. Subh Sneh ITI&rsquo;s NCVT MIS code is PU09002115 and its UP SCVT code is 2728."),
     ("What is the fee at a private ITI in Kanpur?", "Fees differ by institute and trade. At Subh Sneh ITI the tuition fee is decided by NCVT/DGT and the government each year; call 8840315353 for this session&rsquo;s fee. The UP Government scholarship reimburses approximately the whole tuition fee for eligible students."),
     ("Private or government ITI: which is better?", "Both give the same council certificate for the same trade. Government ITIs usually cost less but have limited seats; private ITIs offer more seats, including management seats. See our government vs private ITI guide."),
 ]
 CHECK_ROWS = [
-    ("1. Recognition", "Your certificate comes from NCVT/SCVT, so the institute and trade must be recognised.", "NCVT recognised; Fitter and Electrician are NCVT-approved. SCVT code 2728."),
+    ("1. Recognition", "Your certificate comes from NCVT/SCVT, so the institute and trade must be recognised.", "Fitter and Electrician are NCVT-approved (NCVT MIS code PU09002115). UP SCVT code 2728."),
     ("2. Your trade", "Not every ITI offers every trade.", "Fitter (60 seats), Electrician (40) and Sewing Technology (40); COPA (NCVT) through a partner ITI. All trades are open to girls."),
     ("3. Eligibility &amp; duration", "Make sure you qualify and know how long it takes.", "Fitter &amp; Electrician: class 10 with Science, 2 years. Sewing Technology: class 8, 1 year. COPA: class 10, 1 year."),
     ("4. Placement record", "Ask for a year-wise list of placed trainees with company names.", "Placement cell; Rojgar Mela 2025 (25+ companies) and Mega Job Fair 2026 (20+); 1350+ students placed."),
@@ -998,6 +998,7 @@ PAGES["copa.html"] = dict(
 # ------------------------------------------------------------------ Hindi page
 HI_FAQ = [
     ("कानपुर में सबसे अच्छा प्राइवेट आईटीआई कौन सा है?", "सबसे अच्छा आईटीआई आपके ट्रेड, प्लेसमेंट रिकॉर्ड, फीस और मान्यता पर निर्भर करता है। एडमिशन से पहले NCVT/SCVT मान्यता, वर्कशॉप, साल-वार प्लेसमेंट सूची और छात्रवृत्ति ज़रूर जाँचें, और कैंपस देखने जाएँ। शुभ स्नेह प्राइवेट आईटीआई, गोविंद नगर में NCVT मान्यता प्राप्त फिटर और इलेक्ट्रीशियन ट्रेड, प्लेसमेंट सेल और छात्रवृत्ति सहायता उपलब्ध है।"),
+    ("क्या शुभ स्नेह आईटीआई NCVT से मान्यता प्राप्त है?", "हाँ। शुभ स्नेह प्राइवेट आईटीआई के फिटर और इलेक्ट्रीशियन ट्रेड NCVT (भारत सरकार, DGT) से मान्यता प्राप्त हैं। संस्थान का NCVT MIS आईटीआई कोड PU09002115 है और UP SCVT आईटीआई कोड 2728 है।"),
     ("आईटीआई एडमिशन 2027 कब से शुरू होगा?", "शुभ स्नेह आईटीआई में 2027-28 सत्र के लिए एडमिशन जून 2027 से 28 अगस्त 2027 तक होंगे। कार्यालय सोमवार से शनिवार, सुबह 10:00 से शाम 5:30 तक खुला रहता है।"),
     ("क्या लड़कियाँ आईटीआई में एडमिशन ले सकती हैं?", "हाँ। शुभ स्नेह आईटीआई के सभी ट्रेड, फिटर, इलेक्ट्रीशियन, सीविंग टेक्नोलॉजी और कोपा, लड़कियों और लड़कों दोनों के लिए खुले हैं।"),
     ("किस ट्रेड में कितनी सीटें हैं?", "2026-27 के लिए: फिटर 60, इलेक्ट्रीशियन 40 और सीविंग टेक्नोलॉजी 40 सीटें। कोपा अभी सहयोगी आईटीआई के माध्यम से; हमारी अपनी कोपा सीटें जल्द।"),
@@ -1047,7 +1048,7 @@ PAGES["hindi.html"] = dict(
     + logos_strip(site, "इन कंपनियों में हमारे प्रशिक्षुओं का चयन हुआ है", lang="hi")
     + section(heading("सुविधाएँ", "कैंपस की सुविधाएँ") + chips(["कंप्यूटर लैब (मुफ़्त वाई-फाई)", "मुफ़्त लाइब्रेरी", "योग कक्षाएँ", "स्वास्थ्य जाँच शिविर", "स्टूडेंट काउंसिल और क्लब", "पावर बैकअप"], "check"))
     + section(heading("सही आईटीआई चुनें", "कानपुर में सबसे अच्छा प्राइवेट आईटीआई कैसे चुनें?") + checks([
-        "NCVT/SCVT मान्यता और आईटीआई कोड जाँचें; शुभ स्नेह आईटीआई का SCVT कोड 2728 है।", "देखें कि आपका ट्रेड उपलब्ध है और आप उसकी योग्यता पूरी करते हैं।",
+        "NCVT/SCVT मान्यता और आईटीआई कोड जाँचें; शुभ स्नेह आईटीआई का NCVT MIS कोड PU09002115 और SCVT कोड 2728 है।", "देखें कि आपका ट्रेड उपलब्ध है और आप उसकी योग्यता पूरी करते हैं।",
         "साल-वार प्लेसमेंट सूची और कंपनियों के नाम माँगें।", "वर्कशॉप और लैब में मशीनें और औज़ार देखें।",
         "कुल फीस और छात्रवृत्ति की जानकारी लें।", "Google और Justdial पर रिव्यू पढ़ें और कैंपस ज़रूर देखें।"]), bg="white", narrow=True)
     + section(heading("सवाल-जवाब", "अक्सर पूछे जाने वाले प्रश्न") + faq(HI_FAQ), narrow=True)
